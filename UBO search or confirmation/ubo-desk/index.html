@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UBO Desk</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#16202c;--mute:#5b6878;--line:#dde2e8;--acc:#1f4e8c;
+--crit:#9b1c1c;--high:#c2410c;--med:#a16207;--low:#15803d;--chip:#eef2f7}
+@media (prefers-color-scheme:dark){:root{--bg:#11161d;--card:#18202a;--ink:#e6ebf1;--mute:#96a3b3;--line:#2a3542;
+--acc:#7fb0ff;--chip:#223040;--crit:#f87171;--high:#fb923c;--med:#facc15;--low:#4ade80}}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{display:flex;gap:16px;align-items:center;padding:12px 20px;border-bottom:1px solid var(--line);background:var(--card);flex-wrap:wrap}
+header h1{font-size:17px;margin:0}header .sub{color:var(--mute);font-size:12px}
+nav{display:flex;gap:4px;flex-wrap:wrap}nav button{border:0;background:none;color:var(--mute);padding:7px 12px;border-radius:6px;cursor:pointer;font:inherit}
+nav button.on{background:var(--chip);color:var(--ink);font-weight:600}
+main{max-width:1180px;margin:0 auto;padding:18px 16px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:14px}
+h2{font-size:15px;margin:0 0 10px}h3{font-size:14px;margin:14px 0 6px}
+label{font-size:12px;color:var(--mute);display:block;margin-bottom:3px}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 9px;width:100%}
+.row{display:grid;gap:10px;grid-template-columns:2.2fr 1fr 0.7fr 1fr auto;align-items:end}
+@media(max-width:760px){.row{grid-template-columns:1fr 1fr}}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:6px;padding:8px 14px;cursor:pointer;font:inherit;font-weight:600;white-space:nowrap}
+@media (prefers-color-scheme:dark){.btn{color:#0b1220}}
+.btn.ghost{background:none;color:var(--acc);border:1px solid var(--line)}.btn:disabled{opacity:.5;cursor:wait}
+.muted{color:var(--mute)}.small{font-size:12px}
+.verdict{font-size:18px;font-weight:700;padding:10px 14px;border-radius:8px;background:var(--chip)}
+.sev-critical{color:var(--crit)}.sev-high{color:var(--high)}.sev-medium{color:var(--med)}.sev-low,.sev-none{color:var(--low)}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top;font-size:13px}
+th{color:var(--mute);font-weight:600;font-size:12px}
+.st-ok{color:var(--low)}.st-failed,.st-blocked{color:var(--crit)}.st-skipped{color:var(--mute)}
+.hit{border:1px solid var(--line);border-radius:8px;padding:10px;margin:8px 0}
+.hit .t{font-weight:600}.score{display:inline-block;min-width:44px;text-align:center;border-radius:5px;padding:1px 6px;background:var(--chip);font-weight:700;margin-right:6px}
+.why{font-size:12px;color:var(--mute)}.dec{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap;align-items:center}
+.dec input{flex:1;min-width:200px}.dec button{padding:5px 10px;font-size:12px}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:10px;background:var(--chip);margin-left:6px}
+.pill{margin-bottom:10px}.pill summary{cursor:pointer;font-weight:600;padding:4px 0}
+a{color:var(--acc)}.hidden{display:none}
+pre{white-space:pre-wrap;font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px;max-height:320px;overflow:auto}
+.edges td input,.edges td select{padding:4px 6px}
+svg text{fill:var(--ink);font-size:11px}
+.warn{border-left:3px solid var(--med);padding:6px 10px;background:var(--chip);border-radius:4px;font-size:12px;margin:8px 0}
+@media print{header,nav,.dec,.noprint{display:none!important}body{background:#fff}.card{border:0}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>UBO Desk</h1><div class="sub">Local due-diligence screening · open sources only · <span id="analyst"></span></div></div>
+  <nav id="nav">
+    <button data-t="screen" class="on">Screen</button><button data-t="ubo">Ownership (UBO)</button>
+    <button data-t="batch">Batch</button><button data-t="cases">Cases</button>
+    <button data-t="data">Data &amp; sources</button><button data-t="audit">Audit trail</button>
+  </nav>
+</header>
+<main>
+<section id="t-screen">
+  <div class="card noprint">
+    <div class="row">
+      <div><label>Name (person or company, any script)</label><input id="q-name" placeholder="e.g. Gulnara Karimova / Каримова / ООО Ромашка" autofocus></div>
+      <div><label>Type</label><select id="q-kind"><option value="">Not sure</option><option value="person">Person</option><option value="org">Company / organisation</option></select></div>
+      <div><label>Country (ISO-2)</label><input id="q-country" placeholder="UZ" maxlength="2"></div>
+      <div><label>Birth date / year</label><input id="q-dob" placeholder="1972 or 1972-07-08"></div>
+      <div><button class="btn" id="go">Screen</button></div>
+    </div>
+    <div class="small muted" style="margin-top:8px"><label style="display:inline"><input type="checkbox" id="q-live" checked style="width:auto"> Query live sources (ICIJ, GLEIF, Wikidata, news, SEC, FBI, keyed registries)</label></div>
+  </div>
+  <div id="result"></div>
+</section>
+
+<section id="t-ubo" class="hidden">
+  <div class="card">
+    <h2>Beneficial-ownership calculator</h2>
+    <p class="small muted">Enter each ownership link (who owns what share of whom). The calculator multiplies shares along every path to the subject and adds parallel paths, flags majority-control chains, circular ownership, nominee layers and chains that end at a company. Attach it to the open case so it is part of the risk rating and dossier.</p>
+    <div class="row" style="grid-template-columns:2fr 1fr auto auto">
+      <div><label>Subject company</label><input id="u-target"></div>
+      <div><label>UBO threshold %</label><input id="u-thr" value="25"></div>
+      <div><button class="btn ghost" id="u-add">Add link</button></div>
+      <div><button class="btn" id="u-calc">Calculate</button></div>
+    </div>
+    <table class="edges" style="margin-top:10px"><thead><tr><th>Owner</th><th>Owner type</th><th>Owns %</th><th>Of (owned company)</th><th>Note / source</th><th></th></tr></thead><tbody id="u-edges"></tbody></table>
+    <div class="small muted" id="u-case"></div>
+  </div>
+  <div id="u-out"></div>
+</section>
+
+<section id="t-batch" class="hidden">
+  <div class="card">
+    <h2>Batch screening</h2>
+    <p class="small muted">One name per line, or load a CSV whose first column is the name. Batch runs against the local lists only (fast); open a row for the full live check.</p>
+    <textarea id="b-names" rows="8" placeholder="Name one&#10;Name two"></textarea>
+    <div class="row" style="grid-template-columns:auto 1fr auto auto;margin-top:8px">
+      <input type="file" id="b-file" accept=".csv,.txt">
+      <select id="b-kind"><option value="">Type: not sure</option><option value="person">Persons</option><option value="org">Companies</option></select>
+      <label class="small"><input type="checkbox" id="b-live" style="width:auto"> also live sources (slow)</label>
+      <button class="btn" id="b-go">Run batch</button>
+    </div>
+  </div>
+  <div id="b-out"></div>
+</section>
+
+<section id="t-cases" class="hidden"><div class="card"><h2>Cases</h2><div id="c-out"></div></div></section>
+<section id="t-data" class="hidden"><div class="card"><h2>Local lists</h2><div id="d-out"></div>
+  <div style="margin-top:10px"><label class="small"><input type="checkbox" id="d-peps" style="width:auto"> include OpenSanctions PEP data (about 180 MB more)</label>
+  <button class="btn" id="d-sync">Download / refresh lists</button></div><pre id="d-log" class="hidden"></pre></div>
+  <div class="card"><h2>What this tool checks, and what it does not</h2><div class="small">
+  <p><b>Automated, local:</b> US OFAC SDN and EU consolidated sanctions (official files); OpenSanctions sanctions (UN, UK, BIS Entity List, Canada, Switzerland and more), wanted/crime and debarment collections, optional PEPs.</p>
+  <p><b>Automated, live:</b> ICIJ Offshore Leaks (Panama, Paradise, Pandora Papers, Bahamas, Offshore Leaks), GLEIF LEI and parent companies, Wikidata public offices (PEP signal), GDELT and news RSS adverse media (EN and RU), SEC EDGAR full text, FBI Wanted API; UK Companies House, OpenCorporates and CourtListener when you add keys in <code>.env</code>.</p>
+  <p><b>Manual links:</b> INTERPOL red notices (the site blocks automated access, so the tool does not query it), official OFAC/EU/UK/UN search pages, FATF lists, Uzbek registries.</p>
+  <p><b>Not included, by design:</b> any source that claims to identify intelligence officers or agents. No public dataset like that exists for screening, and trying to unmask intelligence personnel is illegal in several countries. CIA material is used only for country background.</p>
+  <p><b>Licences:</b> OpenSanctions data is free for non-commercial use (CC BY-NC 4.0); client work needs a licence from opensanctions.org, or use the official OFAC/EU lists only. ICIJ data: presence does not mean wrongdoing.</p></div></div>
+</section>
+<section id="t-audit" class="hidden"><div class="card"><h2>Audit trail</h2><div id="a-out"></div></div></section>
+</main>
+<script>
+const TOKEN="__TOKEN__";
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const url=u=>/^https?:\/\//.test(u||"")?esc(u):"#";
+async function api(p,body){const r=await fetch(p,body?{method:"POST",headers:{"Content-Type":"application/json","X-Token":TOKEN},body:JSON.stringify(body)}:{});
+  const j=await r.json().catch(()=>({error:"bad response"}));if(!r.ok)throw new Error(j.error||r.status);return j;}
+let CASE=null;
+document.querySelectorAll("#nav button").forEach(b=>b.onclick=()=>show(b.dataset.t));
+function show(t){document.querySelectorAll("#nav button").forEach(x=>x.classList.toggle("on",x.dataset.t===t));
+  document.querySelectorAll("main>section").forEach(s=>s.classList.toggle("hidden",s.id!=="t-"+t));
+  if(t==="cases")loadCases();if(t==="data")loadData();if(t==="audit")loadAudit();if(t==="ubo")uboCaseLine();}
+
+$("#go").onclick=screen;$("#q-name").addEventListener("keydown",e=>{if(e.key==="Enter")screen();});
+async function screen(){const b=$("#go");const name=$("#q-name").value.trim();if(name.length<2)return;
+  b.disabled=true;b.textContent="Screening…";$("#result").innerHTML='<div class="card muted">Querying local lists and live sources. Live sources can take up to 20 seconds.</div>';
+  try{CASE=await api("/api/screen",{name,kind:$("#q-kind").value,country:$("#q-country").value,dob:$("#q-dob").value,live:$("#q-live").checked,
+     edges:edgesFromTable(),threshold:$("#u-thr").value});renderCase();}
+  catch(e){$("#result").innerHTML=`<div class="card sev-critical">Error: ${esc(e.message)}</div>`}
+  finally{b.disabled=false;b.textContent="Screen";}}
+
+function sevClass(v){const s=(v||"").toLowerCase();return s.startsWith("incomplete")?"sev-high":s.startsWith("critical")?"sev-critical":s.startsWith("high")?"sev-high":s.startsWith("medium")?"sev-medium":"sev-low";}
+function renderCase(){const c=CASE,r=c.result,rk=r.risk,d=c.dispositions;
+  let h=`<div class="card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center">
+   <div><div class="small muted">Case #${c.id} · ${esc(c.created)} · ${esc(c.analyst)}</div><h2 style="margin:2px 0">${esc(c.query.name)}</h2></div>
+   <div class="noprint" style="display:flex;gap:6px"><a class="btn ghost" href="/api/case/${c.id}/dossier.md">Dossier (Markdown)</a><a class="btn ghost" href="/api/case/${c.id}/dossier.json">JSON</a><button class="btn ghost" onclick="window.print()">Print / PDF</button><button class="btn ghost" onclick="toUbo()">Ownership →</button></div></div>
+   <div class="verdict ${sevClass(rk.verdict)}" style="margin-top:10px">${esc(rk.verdict)}</div>
+   <p class="small muted">A hit is a lead, not a finding: confirm or reject each one with a note. No hit means no match in the sources shown as read below, not that the subject is clean.</p></div>`;
+  h+=`<div class="card"><h2>Risk pillars</h2>`;
+  const ORDER=["sanctions","crime","pep","debarment","offshore","media","litigation","jurisdiction","opacity"];
+  for(const [k,p] of Object.entries(rk.pillars).sort((a,b)=>ORDER.indexOf(a[0])-ORDER.indexOf(b[0]))){
+    if(!p.hits.length){h+=`<div class="small"><span class="sev-low">●</span> ${esc(p.label)}: no qualifying hits</div>`;continue;}
+    h+=`<details class="pill" open><summary><span class="sev-${esc(p.severity)}">● ${esc(p.label)}: ${esc((p.severity||"").toUpperCase())}</span> <span class="tag">${esc(p.status)}</span> <span class="tag">${p.hits.length}</span></summary>`;
+    for(const x of p.hits)h+=hitHtml(x,d[x.id]);h+=`</details>`;}
+  h+=`</div>`;
+  h+=`<div class="card"><h2>Source coverage</h2><table><tr><th>Source</th><th>Status</th><th>Retrieved (UTC)</th><th>Results</th><th>Note</th></tr>`;
+  for(const s of r.sources)h+=`<tr><td>${esc(s.source)}</td><td class="st-${esc(s.status)}">${esc(s.status)}</td><td class="small">${esc(s.retrieved_at)}</td><td>${s.hits.length}</td><td class="small">${esc(s.note)}</td></tr>`;
+  h+=`</table><p class="small muted">Jurisdiction lists as of ${esc(r.jurisdictions_as_of)}.</p></div>`;
+  const other=r.sources.flatMap(s=>s.hits.filter(x=>!Object.values(rk.pillars).some(p=>p.hits.some(y=>y.id===x.id))).map(x=>({...x,source:s.source})));
+  if(other.length){h+=`<div class="card"><details><summary><b>All other results (${other.length})</b>: registry records, weak matches and news without adverse headline. Review if relevant.</summary>`;
+    for(const x of other)h+=hitHtml(x,d[x.id]);h+=`</details></div>`;}
+  if(r.ubo)h+=uboHtml(r.ubo);
+  h+=`<div class="card"><h2>Manual checks</h2><p class="small muted">These sources block automated queries or need your login. Open each, search, and record the outcome with a decision note.</p><ul>`+
+     r.manual_checks.map(m=>`<li><a href="${url(m.url)}" target="_blank" rel="noopener noreferrer">${esc(m.label)}</a></li>`).join("")+`</ul></div>`;
+  $("#result").innerHTML=h;}
+function hitHtml(x,dec){const sc=x.score!=null?`<span class="score">${x.score}</span>`:"";
+  return `<div class="hit"><div class="t">${sc}<a href="${url(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.title)}</a> <span class="tag">${esc(x.source)}</span></div>
+   <div class="small">${esc(x.subtitle||"")}</div><div class="why">Why: ${esc((x.why||[]).join("; "))}</div>
+   ${dec?`<div class="small"><b>${esc(dec.decision)}</b> by ${esc(dec.analyst)} ${esc(dec.ts)}: ${esc(dec.note)}</div>`:""}
+   ${CASE&&!String(x.id).startsWith("juris:")&&!String(x.id).startsWith("ubo:")?`<div class="dec"><input placeholder="Justification (required, 10+ characters): DOB, nationality, ID number compared…" data-hit="${esc(x.id)}">
+     <button class="btn" onclick="decide(this,'confirmed')">Confirm match</button><button class="btn ghost" onclick="decide(this,'false_positive')">False positive</button><button class="btn ghost" onclick="decide(this,'escalate')">Escalate</button></div>`:""}</div>`;}
+async function decide(btn,decision){const inp=btn.parentElement.querySelector("input");
+  try{CASE=await api("/api/disposition",{case_id:CASE.id,hit_id:inp.dataset.hit,decision,note:inp.value});renderCase();}catch(e){alert(e.message);}}
+
+/* ---------- UBO ---------- */
+function addEdge(e={}){const tr=document.createElement("tr");
+  tr.innerHTML=`<td><input value="${esc(e.owner||"")}"></td><td><select><option value="person">Person</option><option value="org">Company</option></select></td>
+  <td><input value="${e.pct??""}" placeholder="e.g. 60" style="width:80px"></td><td><input value="${esc(e.owned||$("#u-target").value)}"></td><td><input value="${esc(e.note||"")}"></td>
+  <td><button class="btn ghost" onclick="this.closest('tr').remove()">✕</button></td>`;
+  tr.querySelector("select").value=e.kind||"person";$("#u-edges").appendChild(tr);}
+function edgesFromTable(){return [...document.querySelectorAll("#u-edges tr")].map(tr=>{const i=tr.querySelectorAll("input"),s=tr.querySelector("select");
+  return {owner:i[0].value,kind:s.value,pct:i[1].value===""?null:Number(i[1].value),owned:i[2].value,note:i[3].value};}).filter(e=>e.owner&&e.owned);}
+$("#u-add").onclick=()=>addEdge();
+function uboCaseLine(){$("#u-case").textContent=CASE?`Will be attached to case #${CASE.id} (${CASE.query.name}).`:"No case open: result is shown but not saved. Screen the company first to attach it.";
+  if(CASE&&!$("#u-target").value)$("#u-target").value=CASE.query.name;}
+function toUbo(){show("ubo");$("#u-target").value=CASE.query.name;
+  if(!$("#u-edges").children.length)(CASE.result.suggested_edges||[]).forEach(addEdge);if(!$("#u-edges").children.length)addEdge();}
+$("#u-calc").onclick=async()=>{try{const edges=edgesFromTable(),threshold=$("#u-thr").value;
+  if(CASE&&$("#u-target").value.trim()===CASE.query.name){CASE=await api("/api/ubo",{case_id:CASE.id,edges,threshold});$("#u-out").innerHTML=uboHtml(CASE.result.ubo);renderCase();}
+  else{const r=await api("/api/ubo",{target:$("#u-target").value,edges,threshold});$("#u-out").innerHTML=uboHtml(r.ubo);}}catch(e){alert(e.message);}};
+function uboHtml(u){let h=`<div class="card"><h2>Beneficial ownership of ${esc(u.target)} (threshold ${u.threshold}%)</h2>`;
+  h+=u.flags.map(f=>`<div class="warn">${esc(f)}</div>`).join("");
+  h+=`<table><tr><th>Owner</th><th>Person?</th><th>Effective %</th><th>Control chain</th><th>UBO</th><th>Paths / notes</th></tr>`;
+  for(const o of u.owners)h+=`<tr><td>${esc(o.name)}</td><td>${o.is_natural_person?"yes":"no"}</td><td>${o.effective_pct}</td><td>${o.control?"yes":"no"}</td><td>${o.ubo?"<b class='sev-high'>YES</b>":"no"}</td>
+    <td class="small">${o.paths.map(p=>esc(p.path.join(" → "))+(p.pct!=null?` (${p.pct}%)`:" (unknown %)")).join("<br>")}<br>${esc(o.notes.join("; "))}</td></tr>`;
+  h+=`</table>${graph(u)}</div>`;return h;}
+function graph(u){const nodes=new Map();const lvl=new Map([[u.target,0]]);let changed=true,guard=0;
+  while(changed&&guard++<30){changed=false;for(const e of u.edges){const l=lvl.get(e.owned);if(l!=null&&(lvl.get(e.owner)??-1)<l+1&&l<12){lvl.set(e.owner,l+1);changed=true;}}}
+  const by={};for(const [n,l] of lvl){(by[l]=by[l]||[]).push(n);}const W=900,lv=Object.keys(by).length,H=Math.max(140,lv*90);
+  for(const [l,ns] of Object.entries(by))ns.forEach((n,i)=>nodes.set(n,{x:(i+1)*W/(ns.length+1),y:H-40-l*90}));
+  const ubo=new Set(u.ubos.map(x=>x.name));let s=`<svg viewBox="0 0 ${W} ${H}" style="width:100%;margin-top:12px">`;
+  for(const e of u.edges){const a=nodes.get(e.owner),b=nodes.get(e.owned);if(!a||!b)continue;
+    s+=`<line x1="${a.x}" y1="${a.y+12}" x2="${b.x}" y2="${b.y-12}" stroke="currentColor" opacity=".35"/><text x="${(a.x+b.x)/2+4}" y="${(a.y+b.y)/2}">${e.pct==null?"?":e.pct}%</text>`;}
+  for(const [n,p] of nodes){const col=n===u.target?"var(--acc)":ubo.has(n)?"var(--high)":"var(--mute)";
+    s+=`<rect x="${p.x-80}" y="${p.y-12}" width="160" height="24" rx="5" fill="var(--card)" stroke="${col}" stroke-width="1.5"/><text x="${p.x}" y="${p.y+4}" text-anchor="middle">${esc(n.length>26?n.slice(0,25)+"…":n)}</text>`;}
+  return s+"</svg>";}
+
+/* ---------- batch ---------- */
+$("#b-file").onchange=async e=>{const t=await e.target.files[0].text();
+  $("#b-names").value=t.split(/\r?\n/).map(l=>l.split(/[,;\t]/)[0].replace(/^"|"$/g,"").trim()).filter(Boolean).join("\n");};
+$("#b-go").onclick=async()=>{const names=$("#b-names").value.split(/\n/).map(s=>s.trim()).filter(Boolean);if(!names.length)return;
+  $("#b-out").innerHTML=`<div class="card muted">Screening ${names.length} name(s)…</div>`;
+  try{const rows=await api("/api/batch",{names,kind:$("#b-kind").value,live:$("#b-live").checked});
+    $("#b-out").innerHTML=`<div class="card"><table><tr><th>Name</th><th>Verdict</th><th>Best match</th><th>Results</th><th></th></tr>`+
+    rows.map(r=>`<tr><td>${esc(r.name)}</td><td class="${sevClass(r.verdict)}">${esc(r.verdict)}</td><td>${r.top_score||"-"}</td><td>${r.hits}</td><td><a href="#" onclick="openCase(${r.case_id});return false">open</a></td></tr>`).join("")+`</table></div>`;}
+  catch(e){$("#b-out").innerHTML=`<div class="card sev-critical">${esc(e.message)}</div>`}};
+
+/* ---------- cases / data / audit ---------- */
+async function loadCases(){const rows=await api("/api/cases");$("#c-out").innerHTML=rows.length?`<table><tr><th>#</th><th>Subject</th><th>Type</th><th>Created</th><th>Analyst</th><th>Verdict</th></tr>`+
+  rows.map(r=>`<tr><td>${r.id}</td><td><a href="#" onclick="openCase(${r.id});return false">${esc(r.subject)}</a></td><td>${esc(r.kind)}</td><td class="small">${esc(r.created)}</td><td>${esc(r.analyst)}</td><td class="${sevClass(r.verdict)} small">${esc(r.verdict)}</td></tr>`).join("")+"</table>":"<p class='muted'>No cases yet.</p>";}
+async function openCase(id){CASE=await api("/api/case/"+id);show("screen");$("#q-name").value=CASE.query.name;renderCase();}
+async function loadData(){const s=await api("/api/status");$("#analyst").textContent="analyst: "+s.analyst;
+  $("#d-out").innerHTML=(s.datasets.length?`<table><tr><th>List</th><th>Records</th><th>Fetched (UTC)</th><th>Published</th><th>Checksum</th><th>Licence</th></tr>`+
+   s.datasets.map(d=>`<tr><td>${esc(d.name)}</td><td>${d.rows}</td><td class="small">${esc(d.fetched_at)}</td><td class="small">${esc(d.published_at)}</td><td class="small">${esc(d.checksum)} ${d.checksum_verified?"✓ verified":"(recorded)"}</td><td class="small">${esc(d.licence)}</td></tr>`).join("")+"</table>"
+   :`<div class="warn">No lists downloaded yet. Screening will report INCOMPLETE until you download them.</div>`)+
+   `<h3>Optional API keys (.env)</h3>`+Object.entries(s.keys).map(([k,v])=>`<div class="small">${v?"✓":"–"} ${esc(k)}</div>`).join("")+
+   `<p class="small muted">FATF / jurisdiction lists: ${esc(s.jurisdictions_as_of)} (edit config/jurisdictions.json after each FATF plenary).</p>`;
+  if(s.sync_running)pollSync();}
+$("#d-sync").onclick=async()=>{try{await api("/api/sync",{peps:$("#d-peps").checked});pollSync();}catch(e){alert(e.message)}};
+async function pollSync(){$("#d-log").classList.remove("hidden");$("#d-sync").disabled=true;const s=await api("/api/sync");$("#d-log").textContent=s.log.join("\n");
+  if(s.running)setTimeout(pollSync,2000);else{$("#d-sync").disabled=false;loadData();}}
+async function loadAudit(){const a=await api("/api/audit");$("#a-out").innerHTML=`<div class="${a.verify.ok?"sev-low":"sev-critical"}">Hash chain ${a.verify.ok?"intact":"BROKEN at row "+a.verify.broken_at} (${a.verify.checked} rows checked)</div>`+
+  `<table><tr><th>#</th><th>Time (UTC)</th><th>Analyst</th><th>Action</th><th>Detail</th></tr>`+a.rows.map(r=>`<tr><td>${r.seq}</td><td class="small">${esc(r.ts)}</td><td>${esc(r.analyst)}</td><td>${esc(r.action)}</td><td class="small">${esc(r.detail.slice(0,300))}</td></tr>`).join("")+"</table>";}
+loadData();
+</script>
+</body>
+</html>

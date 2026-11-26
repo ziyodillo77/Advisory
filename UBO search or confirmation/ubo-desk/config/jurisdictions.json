@@ -1,0 +1,20 @@
+{
+  "_read_me": "Dated values. FATF updates its lists after each plenary (February, June, October). Check https://www.fatf-gafi.org/en/countries/black-and-grey-lists.html and edit this file; the app shows as_of on every report.",
+  "as_of": "2025-10 FATF plenary (verify: may be out of date)",
+  "fatf_call_for_action": {"KP": "North Korea", "IR": "Iran", "MM": "Myanmar"},
+  "fatf_increased_monitoring": {
+    "DZ": "Algeria", "AO": "Angola", "BO": "Bolivia", "BG": "Bulgaria", "CM": "Cameroon",
+    "CI": "Cote d'Ivoire", "CD": "DR Congo", "HT": "Haiti", "KE": "Kenya", "LA": "Lao PDR",
+    "LB": "Lebanon", "MC": "Monaco", "NA": "Namibia", "NP": "Nepal", "SS": "South Sudan",
+    "SY": "Syria", "VE": "Venezuela", "VN": "Vietnam", "VG": "British Virgin Islands", "YE": "Yemen"
+  },
+  "_offshore_note": "Heuristic list of jurisdictions often used for holding/shell layers. Not a legal designation; edit to your policy.",
+  "offshore_layering": {
+    "VG": "British Virgin Islands", "KY": "Cayman Islands", "BM": "Bermuda", "PA": "Panama",
+    "SC": "Seychelles", "BZ": "Belize", "BS": "Bahamas", "MH": "Marshall Islands", "WS": "Samoa",
+    "VU": "Vanuatu", "AI": "Anguilla", "TC": "Turks and Caicos", "GI": "Gibraltar", "IM": "Isle of Man",
+    "JE": "Jersey", "GG": "Guernsey", "LI": "Liechtenstein", "MU": "Mauritius", "CY": "Cyprus",
+    "AE": "United Arab Emirates (free zones)", "HK": "Hong Kong", "LU": "Luxembourg", "MT": "Malta",
+    "NV-US": "Nevada (US)", "DE-US": "Delaware (US)", "WY-US": "Wyoming (US)"
+  }
+}
