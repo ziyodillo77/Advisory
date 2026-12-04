@@ -1,0 +1,419 @@
+{
+ "_note": "Tiers: A = official state, B = domestic private media, C = state-aligned private media, D = foreign or exile independent media, E = aggregator (discovery only). Feeds checked 2026-12-04.",
+ "tiers": {
+  "A": {
+   "label": "Official",
+   "use": "What the state says and when it says it. Silent on elite arrests, security services and protests until a decision is final."
+  },
+  "B": {
+   "label": "Domestic private",
+   "use": "Fast and detailed on decrees, appointments, economy. Self-censors on the president's family, security services and big detentions."
+  },
+  "C": {
+   "label": "State-aligned",
+   "use": "Uzbek outlets close to the official line, and foreign state or pro-government media (Russian, Azerbaijani). Often skip embarrassing stories (e.g. the Nov 2026 Butterfly hack claims). Absence here proves nothing."
+  },
+  "D": {
+   "label": "Foreign / exile independent",
+   "use": "Usually first on detentions, purges and rights cases, often from anonymous sources. Treat a single D report as a lead until a second outlet or an official act confirms it."
+  },
+  "T": {
+   "label": "Analysis / think tank",
+   "use": "Published research and analysis (Carnegie, Crisis Group, Jamestown, CABAR, CACI Analyst). Good for context and for what governments brief privately; slow, and often built on the same anonymous sources as tier D."
+  },
+  "F": {
+   "label": "Foreign government",
+   "use": "Another state's official statement: Kremlin, Russian MFA, US State Department, EEAS, China MFA. The public part of the diplomatic channel; authoritative for that state's position only, never Uzbek official confirmation."
+  },
+  "E": {
+   "label": "Aggregator",
+   "use": "Discovery only. Each hit is labelled with its real outlet; an outlet not in this list is 'unknown' and needs checking."
+  },
+  "?": {
+   "label": "Unknown outlet",
+   "use": "Reached us through an aggregator from an outlet not rated here. Check who runs it before relying on it."
+  }
+ },
+ "sources": [
+  {
+   "id": "uza",
+   "name": "UzA (national news agency)",
+   "tier": "A",
+   "lang": "en",
+   "kind": "rss",
+   "url": "https://uza.uz/en/rss",
+   "outlet": "UzA"
+  },
+  {
+   "id": "president",
+   "name": "president.uz",
+   "tier": "A",
+   "lang": "en",
+   "kind": "gnews",
+   "query": "site:president.uz",
+   "outlet": "president.uz"
+  },
+  {
+   "id": "kun_en",
+   "name": "Kun.uz (EN)",
+   "tier": "B",
+   "lang": "en",
+   "kind": "rss",
+   "url": "https://kun.uz/en/news/rss",
+   "outlet": "Kun.uz"
+  },
+  {
+   "id": "kun_uz",
+   "name": "Kun.uz (UZ)",
+   "tier": "B",
+   "lang": "uz",
+   "kind": "rss",
+   "url": "https://kun.uz/news/rss",
+   "outlet": "Kun.uz"
+  },
+  {
+   "id": "gazeta_en",
+   "name": "Gazeta.uz (EN)",
+   "tier": "B",
+   "lang": "en",
+   "kind": "rss",
+   "url": "https://www.gazeta.uz/en/rss/",
+   "outlet": "Gazeta.uz"
+  },
+  {
+   "id": "gazeta_ru",
+   "name": "Gazeta.uz (RU)",
+   "tier": "B",
+   "lang": "ru",
+   "kind": "rss",
+   "url": "https://www.gazeta.uz/ru/rss/",
+   "outlet": "Gazeta.uz"
+  },
+  {
+   "id": "spot",
+   "name": "Spot.uz",
+   "tier": "B",
+   "lang": "en",
+   "kind": "rss",
+   "url": "https://www.spot.uz/en/rss/",
+   "outlet": "Spot.uz"
+  },
+  {
+   "id": "yep",
+   "name": "Yep.uz",
+   "tier": "B",
+   "lang": "en",
+   "kind": "rss",
+   "url": "https://yep.uz/en/feed/",
+   "outlet": "Yep.uz"
+  },
+  {
+   "id": "daryo",
+   "name": "Daryo.uz",
+   "tier": "C",
+   "lang": "en",
+   "kind": "rss",
+   "url": "https://daryo.uz/en/feed/",
+   "outlet": "Daryo.uz"
+  },
+  {
+   "id": "uzdaily",
+   "name": "UzDaily",
+   "tier": "C",
+   "lang": "en",
+   "kind": "rss",
+   "url": "https://www.uzdaily.uz/en/rss",
+   "outlet": "UzDaily"
+  },
+  {
+   "id": "ozodlik",
+   "name": "Ozodlik (RFE/RL Uzbek)",
+   "tier": "D",
+   "lang": "uz",
+   "kind": "gnews",
+   "query": "site:ozodlik.org",
+   "outlet": "Ozodlik (RFE/RL)"
+  },
+  {
+   "id": "rferl",
+   "name": "RFE/RL",
+   "tier": "D",
+   "lang": "en",
+   "kind": "gnews",
+   "query": "site:rferl.org Uzbekistan",
+   "outlet": "RFE/RL"
+  },
+  {
+   "id": "eurasianet",
+   "name": "Eurasianet",
+   "tier": "D",
+   "lang": "en",
+   "kind": "gnews",
+   "query": "site:eurasianet.org Uzbekistan",
+   "outlet": "Eurasianet"
+  },
+  {
+   "id": "fergana",
+   "name": "Fergana News Agency",
+   "tier": "D",
+   "lang": "en",
+   "kind": "gnews",
+   "query": "site:fergana.agency Uzbekistan",
+   "outlet": "Fergana News Agency"
+  },
+  {
+   "id": "timesca",
+   "name": "Times of Central Asia",
+   "tier": "D",
+   "lang": "en",
+   "kind": "rss",
+   "url": "https://timesca.com/feed/",
+   "outlet": "Times of Central Asia"
+  },
+  {
+   "id": "diplomat",
+   "name": "The Diplomat (Central Asia)",
+   "tier": "D",
+   "lang": "en",
+   "kind": "rss",
+   "url": "https://thediplomat.com/regions/central-asia/feed/",
+   "outlet": "The Diplomat"
+  },
+  {
+   "id": "gn_en",
+   "name": "Google News: Uzbekistan politics (EN)",
+   "tier": "E",
+   "lang": "en",
+   "kind": "gnews",
+   "query": "Uzbekistan (president OR minister OR detained OR parliament OR Mirziyoyev)"
+  },
+  {
+   "id": "gn_ru",
+   "name": "Google News: Узбекистан политика (RU)",
+   "tier": "E",
+   "lang": "ru",
+   "kind": "gnews",
+   "query": "Узбекистан (Мирзиёев OR задержан OR хоким OR министр)",
+   "hl": "ru",
+   "gl": "RU"
+  },
+  {
+   "id": "uzlidep",
+   "name": "UzLiDeP (party site)",
+   "outlet": "UzLiDeP",
+   "tier": "A",
+   "lang": "uz",
+   "kind": "gnews",
+   "query": "site:uzlidep.uz"
+  },
+  {
+   "id": "gn_party_ru",
+   "name": "Google News: УзЛиДеП (RU)",
+   "tier": "E",
+   "lang": "ru",
+   "kind": "gnews",
+   "query": "УзЛиДеП",
+   "hl": "ru",
+   "gl": "RU"
+  },
+  {
+   "id": "gn_party_en",
+   "name": "Google News: Liberal Democratic Party of Uzbekistan (EN)",
+   "tier": "E",
+   "lang": "en",
+   "kind": "gnews",
+   "query": "Liberal Democratic Party of Uzbekistan"
+  },
+  {
+   "id": "mfa_uz",
+   "name": "MFA of Uzbekistan and embassies (site)",
+   "tier": "A",
+   "lang": "en",
+   "kind": "gnews",
+   "query": "site:mfa.uz OR site:gov.uz/mfa",
+   "outlet": "MFA of Uzbekistan"
+  },
+  {
+   "id": "dipl_en",
+   "name": "Google News: Uzbek diplomacy (EN)",
+   "tier": "E",
+   "lang": "en",
+   "kind": "gnews",
+   "query": "Uzbekistan (ambassador OR embassy OR \"foreign minister\" OR \"Bakhtiyor Saidov\")"
+  },
+  {
+   "id": "dipl_ru",
+   "name": "Google News: дипломатия Узбекистана (RU)",
+   "tier": "E",
+   "lang": "ru",
+   "kind": "gnews",
+   "query": "Узбекистан (посол OR посольство OR \"МИД Узбекистана\" OR \"Бахтиёр Саидов\")",
+   "hl": "ru",
+   "gl": "RU"
+  },
+  {
+   "id": "state_gov",
+   "name": "US State Department (site)",
+   "tier": "F",
+   "lang": "en",
+   "kind": "gnews",
+   "query": "Uzbekistan site:state.gov",
+   "outlet": "U.S. Department of State"
+  },
+  {
+   "id": "mid_ru",
+   "name": "Russian MFA (site)",
+   "tier": "F",
+   "lang": "ru",
+   "kind": "gnews",
+   "query": "Узбекистан site:mid.ru",
+   "hl": "ru",
+   "gl": "RU",
+   "outlet": "MFA of Russia"
+  },
+  {
+   "id": "eeas",
+   "name": "EU External Action Service (site)",
+   "tier": "F",
+   "lang": "en",
+   "kind": "gnews",
+   "query": "Uzbekistan site:eeas.europa.eu",
+   "outlet": "EEAS"
+  },
+  {
+   "id": "think",
+   "name": "Google News: think tanks on Uzbekistan",
+   "tier": "E",
+   "lang": "en",
+   "kind": "gnews",
+   "query": "Uzbekistan (site:carnegieendowment.org OR site:jamestown.org OR site:crisisgroup.org OR site:cabar.asia OR site:cacianalyst.org)"
+  },
+  {
+   "id": "sgb_ru",
+   "name": "Google News: СГБ Узбекистана (RU)",
+   "tier": "E",
+   "lang": "ru",
+   "kind": "gnews",
+   "query": "СГБ Узбекистана",
+   "hl": "ru",
+   "gl": "RU"
+  },
+  {
+   "id": "intel_en",
+   "name": "Google News: Uzbek security and intelligence (EN)",
+   "tier": "E",
+   "lang": "en",
+   "kind": "gnews",
+   "query": "Uzbekistan (\"State Security Service\" OR \"intelligence service\" OR espionage OR spy OR \"threat assessment\")"
+  },
+  {
+   "id": "health_en",
+   "name": "Google News: president's health (EN)",
+   "tier": "E",
+   "lang": "en",
+   "kind": "gnews",
+   "query": "Mirziyoyev (health OR illness OR hospital OR hospitalized OR \"medical treatment\" OR \"not seen\")"
+  },
+  {
+   "id": "health_ru",
+   "name": "Google News: здоровье президента (RU)",
+   "tier": "E",
+   "lang": "ru",
+   "kind": "gnews",
+   "query": "Мирзиёев (здоровье OR болезнь OR госпитализирован OR лечение OR больница OR \"не появлялся\")",
+   "hl": "ru",
+   "gl": "RU"
+  }
+ ],
+ "outlet_tiers": {
+  "_note": "Canonical outlet name -> tier. Aggregator hits are renamed through aliases first, so one outlet in two languages counts once.",
+  "Radio Free Europe/Radio Liberty": "D",
+  "RFE/RL": "D",
+  "Ozodlik (RFE/RL)": "D",
+  "Eurasianet": "D",
+  "Fergana News Agency": "D",
+  "Times of Central Asia": "D",
+  "The Diplomat": "D",
+  "Reuters": "D",
+  "AP News": "D",
+  "Bloomberg": "D",
+  "bne IntelliNews": "D",
+  "Human Rights Watch": "D",
+  "Carnegie Endowment for International Peace": "T",
+  "OCCRP": "D",
+  "RTVI": "D",
+  "TOLOnews": "D",
+  "Kun.uz": "B",
+  "Gazeta.uz": "B",
+  "Spot.uz": "B",
+  "Yep.uz": "B",
+  "Upl.uz": "B",
+  "Repost.uz": "B",
+  "Kursiv Media Uzbekistan": "B",
+  "Daryo.uz": "C",
+  "UzDaily": "C",
+  "Zamin.uz": "C",
+  "Trend News Agency": "C",
+  "Caspian Post": "C",
+  "Life.ru": "C",
+  "Ритм Евразии": "C",
+  "TASS": "C",
+  "RIA Novosti": "C",
+  "president.uz": "A",
+  "UzA": "A",
+  "Yuz.uz": "A",
+  "Kremlin (President of Russia)": "F",
+  "EEAS": "F",
+  "UzLiDeP": "A",
+  "Carnegie Politika": "T",
+  "International Crisis Group": "T",
+  "Crisis Group": "T",
+  "The Jamestown Foundation": "T",
+  "Jamestown": "T",
+  "CABAR.asia": "T",
+  "Central Asia-Caucasus Analyst": "T",
+  "U.S. Department of State": "F",
+  "MFA of Russia": "F",
+  "MFA of China": "F",
+  "MFA of Uzbekistan": "A",
+  "Asia-Plus": "D",
+  "AsiaTerra": "D",
+  "24.KG": "D",
+  "Kaktus.media": "D",
+  "Podrobno.uz": "B",
+  "UzNews.uz": "B",
+  "Qalampir.uz": "B",
+  "Zamon.uz": "B",
+  "Inbusiness.kz": "B",
+  "TRT Russian": "C",
+  "Interfax": "C",
+  "Kabar / KirTAG": "C"
+ },
+ "aliases": {
+  "_note": "Outlet name as a feed prints it -> canonical name.",
+  "Газета.uz": "Gazeta.uz",
+  "Daryo": "Daryo.uz",
+  "UzDaily.uz": "UzDaily",
+  "Ozodlik radiosi": "Ozodlik (RFE/RL)",
+  "The Times Of Central Asia": "Times of Central Asia",
+  "yuz.uz": "Yuz.uz",
+  "Uzbekistan National News Agency": "UzA",
+  "Президент России": "Kremlin (President of Russia)",
+  "Новости Узбекистана — Upl.uz": "Upl.uz",
+  "Kursiv Media Узбекистан": "Kursiv Media Uzbekistan",
+  "Organized Crime and Corruption Reporting Project | OCCRP": "OCCRP",
+  "Trend.Az": "Trend News Agency",
+  "Kun.uz": "Kun.uz",
+  "Spot": "Spot.uz",
+  "ТАСС": "TASS",
+  "РИА Новости": "RIA Novosti",
+  "Life.ru": "Life.ru",
+  "Азия-Плюс": "Asia-Plus",
+  "Азаттык Азия": "Radio Free Europe/Radio Liberty",
+  "Фергана - международное агентство новостей": "Fergana News Agency",
+  "Интерфакс": "Interfax",
+  "TRT Russian.": "TRT Russian",
+  "КирТАГ": "Kabar / KirTAG",
+  "Uza.uz": "UzA"
+ }
+}
