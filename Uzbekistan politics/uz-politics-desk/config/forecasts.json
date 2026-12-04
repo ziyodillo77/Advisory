@@ -1,0 +1,448 @@
+{
+ "as_of": "2026-12-04",
+ "method": "Probabilities are analyst judgement as of the date above, from the evidence listed under each question: base rates of the Mirziyoyev era (2016-2026) adjusted for 2026 events. They are NOT computed from the feed. The feed counts signpost hits so you can see when the evidence moves; re-score a question when its signposts fire, and change the date.",
+ "briefing": [
+  {
+   "title": "Saida Mirziyoyeva's power was written into law",
+   "text": "The constitutional law on the Presidential Administration (signed 14 Aug 2026) makes its head, the president's daughter Saida Mirziyoyeva, deputy chair of the Security Council. It gives the Administration oversight of regional governors and broad immunity for its staff. No succession plan has been announced. Analysts disagree on whether this is succession-building or regime insurance.",
+   "sources": [
+    "https://kun.uz/en/news/2026/08/14/uzbekistan-adopts-constitutional-law-defining-powers-of-presidential-administration",
+    "https://www.rferl.org/a/uzbekistan-s-saida-mirziyoeva-gains-new-powers-fueling-succession-questions/33835766.html",
+    "https://jamestown.substack.com/p/daughter-of-uzbekistans-president"
+   ]
+  },
+  {
+   "title": "A purge is reaching the security services",
+   "text": "Ozodlik reports that former State Security Service (SGB) chief Abdusalom Azizov was re-detained by special forces on the night of 21-22 Nov 2026, after a criminal case for abuse of office and embezzlement was opened in mid-August. The authorities have not confirmed it. Earlier, energy minister Mirzamakhmudov was fired (27 Jul) and reportedly detained, and the migration agency head was dismissed in September. Interior Ministry deputies were detained in January.",
+   "sources": [
+    "https://yep.uz/en/2026/11/ozodlik-reports-detention-abdusalom-azizov/",
+    "https://eurasianet.org/uzbekistan-purge-underway-inside-power-ministries",
+    "https://www.intellinews.com/uzbekistan-s-dismissed-energy-minister-reportedly-detained-over-abuse-of-office-embezzlement-allegations-458937/"
+   ]
+  },
+  {
+   "title": "2026 is the 'emergency regime' year against corruption",
+   "text": "Mirziyoyev declared 2026 a 'state of emergency' in fighting corruption. Dismissals and detentions in the Interior Ministry, the State Assets Agency and the energy sector followed, and three Tashkent district hokims were removed in October. Rights groups note that some officials with convictions have been reappointed.",
+   "sources": [
+    "https://zamin.uz/en/uzbekistan/178737-shavkat-mirziyoyev-announces-emergency-measures-against-corruption.html",
+    "https://www.uzbekforum.org/unsinkable-officials-with-criminal-convictions-and-links-to-corruption-reappointed-in-senior-government-positions/"
+   ]
+  },
+  {
+   "title": "Data-security shock and information control",
+   "text": "On 1 Nov 2026 a group called 'Butterfly' claimed it had data on 27 million citizens, then walked the claim back. The digital minister neither confirmed nor denied a breach. Several state-aligned outlets did not report it at all. In August, anonymous 'audio leak' stories spread on copy-paste sites with no credible origin: treat them as information operations until proven otherwise.",
+   "sources": [
+    "https://timesca.com/hackers-walk-back-claim-of-uzbekistan-data-leak-affecting-27-million/",
+    "https://www.gazeta.uz/en/2026/11/04/cybersecurity/"
+   ]
+  },
+  {
+   "title": "Foreign policy: balancing, with more US contact",
+   "text": "Putin invited Mirziyoyev on a state visit in May 2027, conveying the invitation through Saida Mirziyoyeva on 2 Dec. Russian troops held joint drills in Uzbekistan in October. Mirziyoyev attended Trump's Board of Peace in February and keeps inviting Trump to Tashkent. Remittances still depend on Russia (72% in Q1), while returns of Uzbek migrants from Russia are rising.",
+   "sources": [
+    "https://zamin.uz/en/world/228611-putin-invited-mirziyoyev-to-russia-what-was-discussed-with-saida-mirziyoyeva.html",
+    "https://www.gazeta.uz/en/2026/08/07/us-call/",
+    "https://timesca.com/uzbek-labor-migration-russia-returns/"
+   ]
+  },
+  {
+   "title": "Calendar ahead",
+   "text": "8 Dec: Constitution Day. Late December: the president's annual address to the Oliy Majlis, which usually announces the next year's reforms and personnel signals. May 2027: planned state visit to Russia. The IMF raised its 2026 growth forecast to 8% and warns the economy is overheating, so watch for price or energy shortages becoming political in winter.",
+   "sources": [
+    "https://www.gazeta.uz/oz/2026/12/02/imf-report/",
+    "https://thediplomat.com/2026/11/uzbekistans-energy-sector-faces-the-perfect-storm/"
+   ]
+  }
+ ],
+ "topics": {
+  "succession": {
+   "label": "Succession & ruling family",
+   "kw": [
+    "succession",
+    "saida mirziyoyev",
+    "mirziyoyeva",
+    "presidential administration",
+    "security council",
+    "ruling family",
+    "son-in-law",
+    "otabek umarov",
+    "преемни",
+    "мирзиёева",
+    "администрац",
+    "vorisl",
+    "prezident administratsiyasi"
+   ]
+  },
+  "security": {
+   "label": "Security services & law enforcement",
+   "kw": [
+    "state security service",
+    "sgb",
+    "security chief",
+    "azizov",
+    "national guard",
+    "interior minist",
+    "prosecutor general",
+    "special forces",
+    "сгб",
+    "службы государственной безопасности",
+    "мвд",
+    "генпрокур",
+    "dxx",
+    "ichki ishlar",
+    "bosh prokuratura"
+   ]
+  },
+  "corruption": {
+   "label": "Anti-corruption & detentions",
+   "kw": [
+    "corruption",
+    "embezzl",
+    "detained",
+    "arrested",
+    "bribe",
+    "abuse of office",
+    "criminal case",
+    "pretrial",
+    "коррупц",
+    "задержан",
+    "арестован",
+    "хищени",
+    "уголовное дело",
+    "korrupsiya",
+    "hibsga",
+    "ushlandi",
+    "jinoyat ishi",
+    "pora"
+   ]
+  },
+  "personnel": {
+   "label": "Appointments & dismissals",
+   "kw": [
+    "appointed",
+    "dismissed",
+    "relieved of",
+    "resign",
+    "new minister",
+    "hokim",
+    "khokim",
+    "назначен",
+    "освобожден",
+    "отставк",
+    "хоким",
+    "lavozimiga tayinlandi",
+    "ozod etildi",
+    "lavozimidan",
+    "hokimi"
+   ]
+  },
+  "elections": {
+   "label": "Parliament, elections, constitution",
+   "kw": [
+    "oliy majlis",
+    "parliament",
+    "senate",
+    "legislative chamber",
+    "election",
+    "referendum",
+    "constitution",
+    "kengash",
+    "олий мажлис",
+    "сенат",
+    "выбор",
+    "конституц",
+    "saylov",
+    "konstitutsiya",
+    "senat"
+   ]
+  },
+  "rights": {
+   "label": "Media, rights, dissent",
+   "kw": [
+    "journalist",
+    "blogger",
+    "human rights",
+    "political prisoner",
+    "protest",
+    "censorship",
+    "sentenced",
+    "karakalpak",
+    "журналист",
+    "блогер",
+    "правозащит",
+    "протест",
+    "каракалпак",
+    "jurnalist",
+    "bloger",
+    "qoraqalpog"
+   ]
+  },
+  "foreign": {
+   "label": "Foreign policy",
+   "kw": [
+    "putin",
+    "kremlin",
+    "russia",
+    "china",
+    "xi jinping",
+    "trump",
+    "united states",
+    "washington",
+    "european union",
+    "afghanistan",
+    "taliban",
+    "kazakhstan",
+    "tajikistan",
+    "путин",
+    "россия",
+    "китай",
+    "трамп",
+    "rossiya",
+    "xitoy",
+    "amerika"
+   ],
+   "needs_uz": true
+  },
+  "econ_politics": {
+   "label": "Economy with political risk",
+   "kw": [
+    "imf",
+    "inflation",
+    "tariff",
+    "gas shortage",
+    "power outage",
+    "electricity",
+    "energy crisis",
+    "remittance",
+    "migrant",
+    "privatization",
+    "wto",
+    "инфляц",
+    "отключени",
+    "дефицит газа",
+    "мигрант",
+    "inflyatsiya",
+    "elektr energiya",
+    "migrant"
+   ]
+  },
+  "info_ops": {
+   "label": "Cyber, leaks, information ops",
+   "kw": [
+    "hacker",
+    "data leak",
+    "audio leak",
+    "leaked",
+    "cyber",
+    "disinformation",
+    "хакер",
+    "утечк",
+    "xaker",
+    "sizib chiq"
+   ]
+  }
+ },
+ "forecasts": [
+  {
+   "id": "f1",
+   "question": "Will Shavkat Mirziyoyev still be president on 31 Dec 2027?",
+   "horizon": "2027-12-31",
+   "p": 0.93,
+   "why": "He has a term to 2030 under the 2023 constitution, full control of the security services and no organised rival. The residual risk is health or an unplanned transfer, which the 2026 law makes easier to stage.",
+   "up": [],
+   "down": [
+    "health",
+    "hospital",
+    "acting president",
+    "здоровь",
+    "госпитал",
+    "исполняющ обязанности президента",
+    "sog'lig"
+   ],
+   "require": [
+    "mirziyoyev",
+    "мирзиёев",
+    "president's",
+    "президента"
+   ]
+  },
+  {
+   "id": "f2",
+   "question": "Will Saida Mirziyoyeva be named to a formally constitutional post that puts her in the line of succession (Senate chair, PM or a new VP-type post), or be openly named successor, by 31 Dec 2027?",
+   "horizon": "2027-12-31",
+   "p": 0.12,
+   "why": "The August 2026 law gave her real power without a line-of-succession post (the Senate chair is acting president). A move would need a Senate seat or a constitutional change; nothing scheduled points to it. Up from about 5% before the law.",
+   "up": [
+    "senate chair",
+    "chairman of the senate",
+    "председател сената",
+    "vice president",
+    "вице-президент",
+    "successor",
+    "преемни",
+    "senat raisi"
+   ],
+   "down": [],
+   "require": [
+    "saida",
+    "саида",
+    "mirziyoyeva",
+    "мирзиёева"
+   ]
+  },
+  {
+   "id": "f3",
+   "question": "Will at least one more current or former minister-level, deputy-minister-level or security-service chief be reported detained or charged by 31 Mar 2027?",
+   "horizon": "2027-03-31",
+   "p": 0.75,
+   "why": "The pattern since January 2026 is one or more such cases every 4 to 8 weeks (Interior deputies in Jan, energy minister in Jul, Azizov in Aug and Nov). The emergency regime runs through 2026 and the Azizov case may pull in associates.",
+   "up": [
+    "detained",
+    "arrested",
+    "задержан",
+    "арестован",
+    "hibsga olindi",
+    "ushlandi",
+    "former minister",
+    "former deputy minister",
+    "бывший министр",
+    "sobiq vazir"
+   ],
+   "down": [],
+   "require": [
+    "minister",
+    "министр",
+    "vazir",
+    "security service",
+    "sgb",
+    "сгб",
+    "chief",
+    "head of",
+    "глава",
+    "rahbar",
+    "hokim",
+    "хоким"
+   ]
+  },
+  {
+   "id": "f4",
+   "question": "Will a state body or state media officially confirm a criminal case against ex-SGB chief Abdusalom Azizov by 31 Mar 2027?",
+   "horizon": "2027-03-31",
+   "p": 0.4,
+   "why": "Tashkent has stayed silent on the energy minister's reported detention for months. Security-service cases are handled quietly and confirmed only at trial, if at all.",
+   "up": [
+    "azizov",
+    "азизов"
+   ],
+   "down": []
+  },
+  {
+   "id": "f5",
+   "question": "Will Prime Minister Abdulla Aripov leave office by 31 Dec 2027?",
+   "horizon": "2027-12-31",
+   "p": 0.25,
+   "why": "He has been PM since 2016 and survived the 2024 re-formation of government. Anti-corruption and energy failures raise the odds of cabinet change, but he has stayed through bigger shocks.",
+   "up": [
+    "aripov",
+    "арипов",
+    "prime minister resign",
+    "отставк правительств",
+    "new prime minister"
+   ],
+   "down": []
+  },
+  {
+   "id": "f6",
+   "question": "Will Mirziyoyev make the state visit to Russia by 31 May 2027?",
+   "horizon": "2027-05-31",
+   "p": 0.8,
+   "why": "Putin's invitation for May 2027 is public and both sides want it. Such visits slip but are rarely cancelled.",
+   "up": [
+    "state visit to russia",
+    "государственный визит в россию",
+    "moscow visit"
+   ],
+   "down": [
+    "visit postponed",
+    "визит отложен"
+   ]
+  },
+  {
+   "id": "f7",
+   "question": "Will Donald Trump visit Uzbekistan by 31 Dec 2027?",
+   "horizon": "2027-12-31",
+   "p": 0.15,
+   "why": "Invitations were repeated in February, June and August 2026 with no date. No sitting US president has visited Central Asia since the region's independence.",
+   "up": [
+    "trump visit",
+    "trump to visit",
+    "визит трампа",
+    "tramp tashrif"
+   ],
+   "down": []
+  },
+  {
+   "id": "f8",
+   "question": "Will a law providing for direct popular election of hokims (regional governors) be adopted by 31 Dec 2027?",
+   "horizon": "2027-12-31",
+   "p": 0.05,
+   "why": "The 2026 reforms split the governor and council-chair roles but kept appointment from above. The new law also routes hokim oversight through the Presidential Administration, which points the other way.",
+   "up": [
+    "direct election of hokim",
+    "прямые выборы хоким",
+    "hokimlarni saylash"
+   ],
+   "down": []
+  },
+  {
+   "id": "f9",
+   "question": "Will there be unrest on the scale of Karakalpakstan 2022 (deaths, or a declared state of emergency in a region) by 31 Dec 2027?",
+   "horizon": "2027-12-31",
+   "p": 0.06,
+   "why": "One such episode in ten years. Triggers to watch are winter energy and gas shortages, migrant returns from Russia and price spikes. The state's control capacity is high.",
+   "up": [
+    "protest",
+    "unrest",
+    "state of emergency",
+    "curfew",
+    "протест",
+    "беспорядк",
+    "чрезвычайное положение",
+    "namoyish",
+    "tartibsizlik"
+   ],
+   "down": []
+  },
+  {
+   "id": "f10",
+   "question": "Will at least one journalist or blogger be sentenced to prison or forced psychiatric treatment by 30 Jun 2027?",
+   "horizon": "2027-06-30",
+   "p": 0.8,
+   "why": "Several such cases a year in 2021-2026 (for example the 16-year sentence of Karakalpak journalist Tajimuratov).",
+   "up": [
+    "blogger sentenced",
+    "journalist sentenced",
+    "блогер осужден",
+    "журналист осужден",
+    "bloger qamal",
+    "psychiatric"
+   ],
+   "down": []
+  },
+  {
+   "id": "f11",
+   "question": "Will the president's annual address to the Oliy Majlis be delivered by 31 Jan 2027 and announce a named governance or anti-corruption reform package?",
+   "horizon": "2027-01-31",
+   "p": 0.85,
+   "why": "The address is held almost every December and sets the next year's agenda. 2026 itself was framed through the anti-corruption 'emergency'.",
+   "up": [
+    "address to the oliy majlis",
+    "послание олий мажлис",
+    "murojaatnoma"
+   ],
+   "down": [
+    "address postponed"
+   ]
+  }
+ ]
+}
