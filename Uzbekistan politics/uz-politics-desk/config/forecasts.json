@@ -3,11 +3,13 @@
  "method": "Probabilities are analyst judgement as of the date above, from the evidence listed under each question: base rates of the Mirziyoyev era (2016-2026) adjusted for 2026 events. They are NOT computed from the feed. The feed counts signpost hits so you can see when the evidence moves; re-score a question when its signposts fire, and change the date.",
  "briefing": [
   {
-   "title": "Today (4 Dec): ruling party congress",
-   "text": "UzLiDeP (Movement of Entrepreneurs and Businesspeople – Liberal Democratic Party), the president's party, holds its congress today with about 1,500 delegates. The announced agenda is a new political programme (the 'strategy'), an ideological update and a review of the party's structure. Reports that the congress will rename the party and elect Saida Mirziyoyeva as leader, as a step towards a presidential run, are NOT confirmed by any source found as of 4 Dec. Party chair Aktam Haitov is the listed leader. If she is elected, it is the clearest succession signal so far: see forecasts f2, f12 and f13.",
+   "title": "4 Dec: ruling party congress renamed UzLiDeP",
+   "text": "UzLiDeP, the president's party, held its second congress in Tashkent on 4 Dec (1,489 participants). CONFIRMED by Gazeta.uz, Kun.uz and Repost.uz: it renamed itself the New Uzbekistan Party ('Yangi O'zbekiston'), adopted a new programme with five priority areas, declared a centrist position and widened its target electorate from business people to other groups. NOT REPORTED as of 14:55 Tashkent time: a new chair, and Saida Mirziyoyeva in any party post. If she is elected chair, it is the clearest succession signal so far: see forecasts f2, f12 and f13. Note: 'Yangi O'zbekiston' is also a state slogan and a newspaper title, so the desk matches only 'New Uzbekistan Party' phrasings.",
    "sources": [
-    "https://tafs.uz/en/2026/11/27/ozlidep-to-hold-its-next-congress-on-december-4",
-    "https://en.wikipedia.org/wiki/Uzbekistan_Liberal_Democratic_Party"
+    "https://kun.uz/news/2026/12/04/ozlidep-nomi-yangi-ozbekistonga-ozgardi-63498",
+    "https://kun.uz/en/news/2026/12/04/uzlidep-changes-its-name-to-new-uzbekistan-party-63499",
+    "https://www.gazeta.uz/ru/2026/12/04/new-uzbekistan-party/",
+    "https://tafs.uz/en/2026/11/27/ozlidep-to-hold-its-next-congress-on-december-4"
    ]
   },
   {
@@ -343,7 +345,19 @@
     "party's new name",
     "partiya nomi",
     "узлидеп",
-    "лидеп"
+    "лидеп",
+    "new uzbekistan party",
+    "party of new uzbekistan",
+    "партия «новый узбекистан»",
+    "партии «новый узбекистан»",
+    "партией «новый узбекистан»",
+    "партия \"новый узбекистан\"",
+    "партия нового узбекистана",
+    "партии нового узбекистана",
+    "партией нового узбекистана",
+    "«yangi o'zbekiston» partiyasi",
+    "yangi o'zbekiston partiyasi",
+    "«янги узбекистон»"
    ]
   }
  },
@@ -442,7 +456,19 @@
     "председателем партии",
     "partiya raisi",
     "lidep",
-    "лдпу"
+    "лдпу",
+    "new uzbekistan party",
+    "party of new uzbekistan",
+    "партия «новый узбекистан»",
+    "партии «новый узбекистан»",
+    "партией «новый узбекистан»",
+    "партия \"новый узбекистан\"",
+    "партия нового узбекистана",
+    "партии нового узбекистана",
+    "партией нового узбекистана",
+    "«yangi o'zbekiston» partiyasi",
+    "yangi o'zbekiston partiyasi",
+    "«янги узбекистон»"
    ],
    "down": [],
    "require": [
@@ -621,7 +647,19 @@
     "partiya raisi",
     "raisi etib saylandi",
     "lidep",
-    "лдпу"
+    "лдпу",
+    "new uzbekistan party",
+    "party of new uzbekistan",
+    "партия «новый узбекистан»",
+    "партии «новый узбекистан»",
+    "партией «новый узбекистан»",
+    "партия \"новый узбекистан\"",
+    "партия нового узбекистана",
+    "партии нового узбекистана",
+    "партией нового узбекистана",
+    "«yangi o'zbekiston» partiyasi",
+    "yangi o'zbekiston partiyasi",
+    "«янги узбекистон»"
    ],
    "down": [],
    "require": [
@@ -642,7 +680,19 @@
     "prezidentlikka nomzod",
     "lidep",
     "лдпу",
-    "party chair"
+    "party chair",
+    "new uzbekistan party",
+    "party of new uzbekistan",
+    "партия «новый узбекистан»",
+    "партии «новый узбекистан»",
+    "партией «новый узбекистан»",
+    "партия \"новый узбекистан\"",
+    "партия нового узбекистана",
+    "партии нового узбекистана",
+    "партией нового узбекистана",
+    "«yangi o'zbekiston» partiyasi",
+    "yangi o'zbekiston partiyasi",
+    "«янги узбекистон»"
    ],
    "down": [],
    "require": [
