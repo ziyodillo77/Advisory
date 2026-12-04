@@ -3,6 +3,14 @@
  "method": "Probabilities are analyst judgement as of the date above, from the evidence listed under each question: base rates of the Mirziyoyev era (2016-2026) adjusted for 2026 events. They are NOT computed from the feed. The feed counts signpost hits so you can see when the evidence moves; re-score a question when its signposts fire, and change the date.",
  "briefing": [
   {
+   "title": "Today (4 Dec): ruling party congress",
+   "text": "UzLiDeP (Movement of Entrepreneurs and Businesspeople – Liberal Democratic Party), the president's party, holds its congress today with about 1,500 delegates. The announced agenda is a new political programme (the 'strategy'), an ideological update and a review of the party's structure. Reports that the congress will rename the party and elect Saida Mirziyoyeva as leader, as a step towards a presidential run, are NOT confirmed by any source found as of 4 Dec. Party chair Aktam Haitov is the listed leader. If she is elected, it is the clearest succession signal so far: see forecasts f2, f12 and f13.",
+   "sources": [
+    "https://tafs.uz/en/2026/11/27/ozlidep-to-hold-its-next-congress-on-december-4",
+    "https://en.wikipedia.org/wiki/Uzbekistan_Liberal_Democratic_Party"
+   ]
+  },
+  {
    "title": "Saida Mirziyoyeva's power was written into law",
    "text": "The constitutional law on the Presidential Administration (signed 14 Aug 2026) makes its head, the president's daughter Saida Mirziyoyeva, deputy chair of the Security Council. It gives the Administration oversight of regional governors and broad immunity for its staff. No succession plan has been announced. Analysts disagree on whether this is succession-building or regime insurance.",
    "sources": [
@@ -12,8 +20,16 @@
    ]
   },
   {
+   "title": "President's health: no credible reports",
+   "text": "Searches in English and Russian on 4 Dec 2026 found no credible 2026 report of illness. Mirziyoyev is 69 and official coverage shows him at work (for example a message to the World Compatriots Congress on 4 Dec). Health matters here because the 2026 law put Saida Mirziyoyeva closer to power while the constitutional successor is still the Senate chair. The desk now tracks two things: health and absence keywords next to the president, and gaps in official coverage of the president, which is the signal that does not depend on rumours. A gap means look, not conclude.",
+   "sources": [
+    "https://kun.uz/news/2026/12/04/shavkat-mirziyoev-biz-uchun-begona-ozbekistonlik-yoq-63471",
+    "https://en.wikipedia.org/wiki/Shavkat_Mirziyoyev"
+   ]
+  },
+  {
    "title": "A purge is reaching the security services",
-   "text": "Ozodlik reports that former State Security Service (SGB) chief Abdusalom Azizov was re-detained by special forces on the night of 21-22 Nov 2026, after a criminal case for abuse of office and embezzlement was opened in mid-August. The authorities have not confirmed it. Earlier, energy minister Mirzamakhmudov was fired (27 Jul) and reportedly detained, and the migration agency head was dismissed in September. Interior Ministry deputies were detained in January.",
+   "text": "Ozodlik reports that former State Security Service (SGB) chief Abdusalom Azizov was re-detained by special forces on the night of 21-22 Nov 2026, after a criminal case for abuse of office and embezzlement was opened in mid-August. The authorities have not confirmed it. Earlier, energy minister Mirzamakhmudov was fired (27 Jul) and reportedly detained, and the migration agency head was dismissed in September. Interior Ministry deputies were detained in January. New (reported 28-30 Nov 2026): a military court sentenced former SGB deputy chief Gayratulla Yoziev to 15 years and six SGB colonels to 15-17 years for corruption. The first reports cite a human-rights defender; Gazeta.uz, Fergana, Interfax and regional outlets carried it. No official statement was found in this feed.",
    "sources": [
     "https://yep.uz/en/2026/11/ozodlik-reports-detention-abdusalom-azizov/",
     "https://eurasianet.org/uzbekistan-purge-underway-inside-power-ministries",
@@ -72,6 +88,72 @@
     "vorisl",
     "prezident administratsiyasi"
    ]
+  },
+  "health": {
+   "label": "President's health & public presence",
+   "kw": [
+    "president's health",
+    "health of the president",
+    "his health",
+    "state of health",
+    "health condition",
+    "health rumour",
+    "health rumor",
+    "hospitalized",
+    "hospitalised",
+    "in hospital",
+    "undergoing treatment",
+    "underwent surgery",
+    "heart attack",
+    "stroke",
+    "not seen in public",
+    "absent from public",
+    "здоровье президента",
+    "здоровья президента",
+    "здоровье мирзиёева",
+    "здоровья мирзиёева",
+    "состояние здоровья",
+    "слухи о здоровье",
+    "госпитализ",
+    "в больнице",
+    "на лечении",
+    "лечение за рубеж",
+    "перенес операцию",
+    "перенёс операцию",
+    "инсульт",
+    "инфаркт",
+    "не появлялся на публике",
+    "не появляется на публике",
+    "prezident sog'lig'i",
+    "sog'lig'i haqida",
+    "kasalxonaga yotqiz",
+    "cancelled visit",
+    "canceled visit",
+    "postponed visit",
+    "visit postponed",
+    "visit cancelled",
+    "отменил визит",
+    "перенес визит",
+    "перенёс визит",
+    "визит перенесен",
+    "визит перенесён",
+    "визит отменен",
+    "визит отменён",
+    "tashrif qoldirildi",
+    "tashrif kechiktirildi"
+   ],
+   "require": [
+    "mirziyoyev",
+    "mirziyoev",
+    "мирзиёев",
+    "мирзиеев",
+    "president",
+    "президент",
+    "prezident",
+    "davlat rahbari",
+    "глава государства"
+   ],
+   "_note": "Counts only next to the president. Healthcare-policy words ('health ministry', 'hospital construction') are deliberately not keywords."
   },
   "security": {
    "label": "Security services & law enforcement",
@@ -240,6 +322,29 @@
     "xaker",
     "sizib chiq"
    ]
+  },
+  "parties": {
+   "label": "Parties & ruling-party congress",
+   "kw": [
+    "lidep",
+    "лдпу",
+    "liberal democratic",
+    "liberal-democrat",
+    "либерально-демократ",
+    "partiya qurultoy",
+    "partiyasi qurultoy",
+    "съезд партии",
+    "съезде партии",
+    "party congress",
+    "political party",
+    "siyosiy partiya",
+    "политической партии",
+    "новое название партии",
+    "party's new name",
+    "partiya nomi",
+    "узлидеп",
+    "лидеп"
+   ]
   }
  },
  "forecasts": [
@@ -248,22 +353,73 @@
    "question": "Will Shavkat Mirziyoyev still be president on 31 Dec 2027?",
    "horizon": "2027-12-31",
    "p": 0.93,
-   "why": "He has a term to 2030 under the 2023 constitution, full control of the security services and no organised rival. The residual risk is health or an unplanned transfer, which the 2026 law makes easier to stage.",
+   "why": "He has a term to 2030 under the 2023 constitution, full control of the security services and no organised rival. The residual risk is health or an unplanned transfer, which the 2026 law makes easier to stage. Health check, 4 Dec 2026: no credible report of illness in 2026 (EN/RU search and this feed); he is 69 (born 24 Jul 1957) and keeps a full public schedule, including the 4 Dec congress message. Watch the 'President in official coverage' gaps and cancelled foreign visits, not rumours.",
    "up": [],
    "down": [
-    "health",
-    "hospital",
+    "president's health",
+    "health of the president",
+    "his health",
+    "state of health",
+    "health condition",
+    "health rumour",
+    "health rumor",
+    "hospitalized",
+    "hospitalised",
+    "in hospital",
+    "undergoing treatment",
+    "underwent surgery",
+    "heart attack",
+    "stroke",
+    "not seen in public",
+    "absent from public",
+    "здоровье президента",
+    "здоровья президента",
+    "здоровье мирзиёева",
+    "здоровья мирзиёева",
+    "состояние здоровья",
+    "слухи о здоровье",
+    "госпитализ",
+    "в больнице",
+    "на лечении",
+    "лечение за рубеж",
+    "перенес операцию",
+    "перенёс операцию",
+    "инсульт",
+    "инфаркт",
+    "не появлялся на публике",
+    "не появляется на публике",
+    "prezident sog'lig'i",
+    "sog'lig'i haqida",
+    "kasalxonaga yotqiz",
+    "cancelled visit",
+    "canceled visit",
+    "postponed visit",
+    "visit postponed",
+    "visit cancelled",
+    "отменил визит",
+    "перенес визит",
+    "перенёс визит",
+    "визит перенесен",
+    "визит перенесён",
+    "визит отменен",
+    "визит отменён",
+    "tashrif qoldirildi",
+    "tashrif kechiktirildi",
     "acting president",
-    "здоровь",
-    "госпитал",
-    "исполняющ обязанности президента",
-    "sog'lig"
+    "исполняющий обязанности президента",
+    "исполняющего обязанности президента",
+    "prezident vazifasini vaqtincha"
    ],
    "require": [
     "mirziyoyev",
+    "mirziyoev",
     "мирзиёев",
-    "president's",
-    "президента"
+    "мирзиеев",
+    "president",
+    "президент",
+    "prezident",
+    "davlat rahbari",
+    "глава государства"
    ]
   },
   {
@@ -271,7 +427,7 @@
    "question": "Will Saida Mirziyoyeva be named to a formally constitutional post that puts her in the line of succession (Senate chair, PM or a new VP-type post), or be openly named successor, by 31 Dec 2027?",
    "horizon": "2027-12-31",
    "p": 0.12,
-   "why": "The August 2026 law gave her real power without a line-of-succession post (the Senate chair is acting president). A move would need a Senate seat or a constitutional change; nothing scheduled points to it. Up from about 5% before the law.",
+   "why": "The August 2026 law gave her real power without a line-of-succession post (the Senate chair is acting president). A move would need a Senate seat or a constitutional change; nothing scheduled points to it. Up from about 5% before the law. A party chair post is not in the line of succession, but it would make her the obvious 2030 nominee and would push this up.",
    "up": [
     "senate chair",
     "chairman of the senate",
@@ -280,7 +436,13 @@
     "вице-президент",
     "successor",
     "преемни",
-    "senat raisi"
+    "senat raisi",
+    "party chair",
+    "party leader",
+    "председателем партии",
+    "partiya raisi",
+    "lidep",
+    "лдпу"
    ],
    "down": [],
    "require": [
@@ -442,6 +604,120 @@
    ],
    "down": [
     "address postponed"
+   ]
+  },
+  {
+   "id": "f12",
+   "question": "Will Saida Mirziyoyeva be elected leader (chair) of UzLiDeP, renamed or not, by 31 Dec 2026?",
+   "horizon": "2026-12-31",
+   "p": 0.25,
+   "why": "The congress is today and its agenda includes a structural review and an ideological update, which fits a leadership change. But no published source says she will be elected, and party office would be a new public role on top of running the Presidential Administration. Resolves within days: check uzlidep.uz, Kun.uz and Gazeta.uz tonight and set this to 0 or 1.",
+   "up": [
+    "party chair",
+    "party leader",
+    "elected chair",
+    "председателем партии",
+    "возглавила",
+    "partiya raisi",
+    "raisi etib saylandi",
+    "lidep",
+    "лдпу"
+   ],
+   "down": [],
+   "require": [
+    "saida",
+    "саида"
+   ]
+  },
+  {
+   "id": "f13",
+   "question": "Will Saida Mirziyoyeva be a registered candidate in the next presidential election (due 2030, or earlier if called early)?",
+   "horizon": "2030-12-31",
+   "p": 0.2,
+   "why": "The August 2026 law and the Kremlin visit show she is being given national weight. Her father may run again in 2030 under the 2023 constitution, and he could also hand power to a non-family figure. If she becomes party leader at today's congress, I would raise this to about 45%.",
+   "up": [
+    "presidential candidate",
+    "run for president",
+    "кандидат в президенты",
+    "prezidentlikka nomzod",
+    "lidep",
+    "лдпу",
+    "party chair"
+   ],
+   "down": [],
+   "require": [
+    "saida",
+    "саида"
+   ]
+  },
+  {
+   "id": "f14",
+   "question": "By 30 Jun 2027, will an official Uzbek source acknowledge a health problem of the president, or will he be absent from official coverage for 14 or more days in a row?",
+   "horizon": "2027-06-30",
+   "p": 0.07,
+   "why": "No credible health reports in 2026 and a dense public schedule. Base rate for a 69-year-old leader over seven months is low but not negligible, and Central Asian states hide illness until it is impossible (Karimov 2016: officials admitted a hospitalisation but not its gravity until they announced his death). So official acknowledgement is a late signal; the leading signals are gaps in official coverage, cancelled visits and rumours on foreign or exile outlets, which this question tracks through signposts.",
+   "up": [
+    "president's health",
+    "health of the president",
+    "his health",
+    "state of health",
+    "health condition",
+    "health rumour",
+    "health rumor",
+    "hospitalized",
+    "hospitalised",
+    "in hospital",
+    "undergoing treatment",
+    "underwent surgery",
+    "heart attack",
+    "stroke",
+    "not seen in public",
+    "absent from public",
+    "здоровье президента",
+    "здоровья президента",
+    "здоровье мирзиёева",
+    "здоровья мирзиёева",
+    "состояние здоровья",
+    "слухи о здоровье",
+    "госпитализ",
+    "в больнице",
+    "на лечении",
+    "лечение за рубеж",
+    "перенес операцию",
+    "перенёс операцию",
+    "инсульт",
+    "инфаркт",
+    "не появлялся на публике",
+    "не появляется на публике",
+    "prezident sog'lig'i",
+    "sog'lig'i haqida",
+    "kasalxonaga yotqiz",
+    "cancelled visit",
+    "canceled visit",
+    "postponed visit",
+    "visit postponed",
+    "visit cancelled",
+    "отменил визит",
+    "перенес визит",
+    "перенёс визит",
+    "визит перенесен",
+    "визит перенесён",
+    "визит отменен",
+    "визит отменён",
+    "tashrif qoldirildi",
+    "tashrif kechiktirildi"
+   ],
+   "down": [],
+   "require": [
+    "mirziyoyev",
+    "mirziyoev",
+    "мирзиёев",
+    "мирзиеев",
+    "president",
+    "президент",
+    "prezident",
+    "davlat rahbari",
+    "глава государства"
    ]
   }
  ]

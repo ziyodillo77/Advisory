@@ -28,10 +28,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 UA = "Mozilla/5.0 (uz-politics-desk; local news reader)"
-TIER_ORDER = {"A": 0, "B": 1, "C": 2, "D": 3, "F": 4, "E": 5, "?": 6}
+TIER_ORDER = {"A": 0, "B": 1, "C": 2, "D": 3, "T": 4, "F": 5, "E": 6, "?": 7}
+# Tiers whose feeds are not about Uzbekistan by default: an item must name the country.
+NEEDS_UZ_TIERS = ("D", "T", "F", "E")
+# Words that make an official item a record of the president being seen at work.
+PRESIDENT_TERMS = ["mirziyoyev", "mirziyoev", "мирзиёев", "мирзиеев", "president", "президент", "prezident",
+                   "davlat rahbari", "глава государства", "head of state"]
 # An item from a foreign or aggregator feed must mention Uzbekistan to count.
 UZ_TERMS = ["uzbek", "узбек", "o'zbek", "ozbek", "özbek", "tashkent", "ташкент", "toshkent",
-            "mirziyoyev", "mirziyoev", "мирзиёев", "karakalpak", "каракалпак", "qoraqalpog",
+            "mirziyoyev", "mirziyoev", "мирзиёев", "lidep", "лидеп", "karakalpak", "каракалпак", "qoraqalpog",
             "samarkand", "самарканд", "fergana", "фергана", "andijan", "андижан"]
 STOP = set("the and for with from that this have will been were into over after about their says said amid new uzbekistan uzbek узбекистан узбекистана".split())
 
@@ -179,11 +184,14 @@ def analyse(items: list[dict], sources_cfg: dict, fc: dict, days: int, now: dt.d
         for a, b in (("ş", "sh"), ("ç", "ch"), ("ö", "o'"), ("ğ", "g'")):
             text = text.replace(a, b)
         about_uz = bool(has_any(text, UZ_TERMS))
-        if it["source_tier"] in ("D", "E") and not about_uz:
+        if it["source_tier"] in NEEDS_UZ_TIERS and not about_uz:
             continue
         # Foreign-affairs words alone (e.g. a Kun.uz item about Russia and the UN) are
         # world news, not Uzbek politics: that topic needs Uzbekistan in the text.
-        hits = [t for t, spec in topics.items() if has_any(text, spec["kw"]) and (about_uz or not spec.get("needs_uz"))]
+        # A topic's "require" list must also match (e.g. health words count only next to the president).
+        hits = [t for t, spec in topics.items()
+                if has_any(text, spec["kw"]) and (about_uz or not spec.get("needs_uz"))
+                and (not spec.get("require") or has_any(text, spec["require"]))]
         if not hits:
             continue
         key = it["link"] or it["title"]
@@ -217,6 +225,32 @@ def analyse(items: list[dict], sources_cfg: dict, fc: dict, days: int, now: dt.d
         undated = sum(1 for i in kept if t in i["topics"] and not i["published"])
         trend[t] = {"label": spec["label"], "recent": recent, "earlier": earlier, "undated": undated}
     return kept, clusters, signposts, trend
+
+
+def presence(items: list[dict], days: int, now: dt.datetime | None = None) -> dict:
+    """Official (tier A) items that show the president at work, per day.
+
+    Long silences in official coverage are the one health signal that does not depend
+    on rumours. A gap is a prompt to look, not a finding: travel, holidays and
+    pre-recorded addresses all produce gaps, and the state can publish old footage."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    since = now - dt.timedelta(days=days)
+    seen = [i for i in items
+            if i["source_tier"] == "A" and i["published"] and since <= i["published"] <= now
+            and has_any((i["title"] + " " + i["summary"]).lower(), PRESIDENT_TERMS)]
+    seen.sort(key=lambda i: i["published"])
+    per_day = {}
+    for i in seen:
+        d = i["published"].date().isoformat()
+        per_day[d] = per_day.get(d, 0) + 1
+    # Gaps between items and from the last item to now. The stretch before the first item
+    # is not counted: official feeds keep only a few days of history, so it measures feed depth.
+    points = [i["published"] for i in seen] + [now]
+    max_gap = max((y - x).total_seconds() / 86400 for x, y in zip(points, points[1:])) if seen else float(days)
+    last = seen[-1] if seen else None
+    return {"n": len(seen), "per_day": per_day, "last": last,
+            "since_last_days": round((now - last["published"]).total_seconds() / 86400, 1) if last else None,
+            "max_gap_days": round(max_gap, 1)}
 
 
 CYR = dict(zip("абвгдеёжзийклмнопрстуфхцчшщъыьэюяўқғҳ",
@@ -299,7 +333,7 @@ def fmt_date(d) -> str:
     return d.strftime("%d %b %Y") if d else "undated"
 
 
-def render(fc, sources_cfg, status, kept, clusters, signposts, trend, days, now) -> str:
+def render(fc, sources_cfg, status, kept, clusters, signposts, trend, days, now, pres=None) -> str:
     ok = sum(1 for s in status if s["ok"])
     tiers = sources_cfg["tiers"]
 
@@ -354,6 +388,21 @@ def render(fc, sources_cfg, status, kept, clusters, signposts, trend, days, now)
         f'<tr><td>{esc(s["name"])}</td><td>{esc(s["tier"])}</td><td>{"ok" if s["ok"] else "<span class=err>failed</span>"}</td>'
         f'<td class="n">{s["n_raw"]}</td><td class="meta">{esc(s["error"] or "")}</td></tr>' for s in status)
     tier_rows = "".join(f'<tr><td><b>{k}</b></td><td>{esc(v["label"])}</td><td>{esc(v["use"])}</td></tr>' for k, v in tiers.items())
+    if pres is None:
+        pres_html = ""
+    elif not pres["n"]:
+        pres_html = ('<h2>President in official coverage</h2><p class="warn">No official item in this window shows the president at work. '
+                     'Check that UzA and president.uz were read (Sources) before reading anything into this.</p>')
+    else:
+        days_row = " ".join(f'<span title="{esc(d)}: {n}">{esc(d[5:])}·{n}</span>' for d, n in sorted(pres["per_day"].items()))
+        lp = pres["last"]
+        alert = (f'<p class="warn">Longest gap in official coverage this window: {pres["max_gap_days"]} days. Check for travel or holidays, then for rumours.</p>'
+                 if pres["max_gap_days"] >= 4 else "")
+        pres_html = (f'<h2>President in official coverage</h2><p class="meta">Items from tier A sources (UzA, president.uz, MFA) that name the president, by day (UTC). '
+                     f'A gap is a reason to look, not a finding: travel, holidays and pre-recorded addresses also cause gaps.</p>'
+                     f'<p>{pres["n"]} items. Latest: <a href="{esc(lp["link"])}" target="_blank" rel="noopener">{esc(lp["title"])}</a> '
+                     f'<span class="meta">{esc(lp.get("source_outlet") or lp["source_name"])} · {pres["since_last_days"]} days ago</span></p>'
+                     f'<p class="meta">{days_row}</p>{alert}')
     topic_opts = "".join(f'<option value="{k}">{esc(v["label"])}</option>' for k, v in fc["topics"].items())
     warn = "" if ok == len(status) else f'<p class="warn">{len(status) - ok} of {len(status)} sources failed this run. Their silence below means nothing: see Sources.</p>'
 
@@ -382,6 +431,7 @@ table{{border-collapse:collapse;width:100%;background:var(--card);border:1px sol
 {warn}
 <h2>What is going on (as of {esc(fc["as_of"])})</h2><div class="grid">{brief}</div>
 <h2>Forecasts</h2><p class="meta">{esc(fc["method"])}</p>{"".join(fc_rows)}
+{pres_html}
 <h2>Topic heat</h2><p class="meta">Political items in the first and second half of the window. ▲ = at least 1.5× more and at least 3 items.</p>
 <div class="wrap"><table><tr><th>Topic</th><th class="n">Earlier</th><th class="n">Recent</th><th></th></tr>{trend_rows}</table></div>
 <h2>Stories</h2>
@@ -390,7 +440,7 @@ table{{border-collapse:collapse;width:100%;background:var(--card);border:1px sol
 <div id="stories">{"".join(story_rows) or "<p class='meta'>No political items in this window.</p>"}</div>
 <h2>Sources this run</h2><div class="wrap"><table><tr><th>Source</th><th>Tier</th><th>Status</th><th class="n">Items</th><th>Error</th></tr>{src_rows}</table></div>
 <h2>How to read the tiers</h2><div class="wrap"><table>{tier_rows}</table></div>
-<p class="meta">Absence of a story is not evidence: Uzbek domestic media rarely report detentions of senior officials until an official act exists, and state-aligned outlets skip embarrassing news. Not covered automatically: Telegram channels (where much Uzbek political news breaks first), court registries and the national legislation database lex.uz. Check those by hand for anything that matters.</p>
+<p class="meta">Absence of a story is not evidence: Uzbek domestic media rarely report detentions of senior officials until an official act exists, and state-aligned outlets skip embarrassing news. Not covered automatically: Telegram channels (where much Uzbek political news breaks first), court registries, the national legislation database lex.uz, and anything classified. The "intelligence" this tool sees is only what is published: statements of the Uzbek State Security Service, foreign governments and think tanks. Check those gaps by hand for anything that matters.</p>
 </main><script>
 const fs=document.getElementById('fs'),ft=document.getElementById('ft');
 function f(){{document.querySelectorAll('.story').forEach(s=>{{const a=!fs.value||s.dataset.status===fs.value,b=!ft.value||s.dataset.topics.split(' ').includes(ft.value);s.style.display=a&&b?'':'none'}})}}
@@ -419,9 +469,10 @@ def main(argv=None):
     now = dt.datetime.now(dt.timezone.utc)
     items, status = collect(sources_cfg, a.days, Path(a.offline) if a.offline else None)
     kept, clusters, signposts, trend = analyse(items, sources_cfg, fc, a.days, now)
+    pres = presence(items, a.days, now)
 
     out = Path(a.out)
-    out.write_text(render(fc, sources_cfg, status, kept, clusters, signposts, trend, a.days, now), encoding="utf-8")
+    out.write_text(render(fc, sources_cfg, status, kept, clusters, signposts, trend, a.days, now, pres), encoding="utf-8")
     (ROOT / "data").mkdir(exist_ok=True)
     snapshot(ROOT / "data" / f"run-{now:%Y-%m-%d-%H%M}.json", status, clusters, signposts, now, a.days)
 
@@ -431,6 +482,10 @@ def main(argv=None):
         print("FAILED: " + "; ".join(failed))
     fired = {k: len(v) for k, v in signposts.items() if v}
     print("Signpost hits: " + (", ".join(f"{k}={n}" for k, n in fired.items()) if fired else "none"))
+    if pres["n"]:
+        print(f"President in official coverage: {pres['n']} items, latest {pres['since_last_days']} days ago, longest gap {pres['max_gap_days']} days.")
+    else:
+        print("President in official coverage: no items in this window (check that the official sources were read).")
     print(f"Report: {out}")
     if not a.no_open:
         webbrowser.open(out.as_uri())

@@ -28,6 +28,7 @@ CFG = {
         {"id": "dom_ru", "name": "Domestic RU", "outlet": "Kun.uz", "tier": "B", "kind": "rss", "url": "x"},
         {"id": "for", "name": "Foreign", "outlet": "RFE/RL", "tier": "D", "kind": "rss", "url": "x"},
         {"id": "agg", "name": "Aggregator", "tier": "E", "kind": "gnews", "query": "q"},
+        {"id": "gov", "name": "Foreign MFA", "outlet": "MFA of Russia", "tier": "F", "kind": "gnews", "query": "q"},
     ],
     "outlet_tiers": {"Eurasianet": "D", "Gazeta.uz": "B"},
     "aliases": {"Газета.uz": "Gazeta.uz"},
@@ -37,6 +38,7 @@ FC = {
         "security": {"label": "Security", "kw": ["security service", "задержан", "detained"]},
         "succession": {"label": "Succession", "kw": ["mirziyoyeva", "мирзиёева"]},
         "foreign": {"label": "Foreign", "kw": ["russia"], "needs_uz": True},
+        "health": {"label": "Health", "kw": ["hospitalized", "visit postponed"], "require": ["mirziyoyev", "president"]},
     },
     "forecasts": [
         {"id": "f3", "up": ["detained", "задержан"], "down": [], "require": ["chief", "глава"]},
@@ -74,7 +76,7 @@ class AnalyseTests(unittest.TestCase):
     def test_missing_source_reported_not_fatal(self):
         _, status, _ = self.run_feeds({"dom": rss([])})
         failed = {s["id"] for s in status if not s["ok"]}
-        self.assertEqual(failed, {"off", "dom_ru", "for", "agg"})
+        self.assertEqual(failed, {"off", "dom_ru", "for", "agg", "gov"})
 
     def test_filters_old_unrelated_and_foreign_without_uz(self):
         _, _, (kept, *_ ) = self.run_feeds({
@@ -123,10 +125,47 @@ class AnalyseTests(unittest.TestCase):
         fc = dict(FC, as_of="2026-12-04", method="m", briefing=[{"title": "b", "text": "t", "sources": ["https://kun.uz/x"]}])
         fc["forecasts"] = [dict(f, question="Q?", horizon="2027", p=0.5, why="w") for f in FC["forecasts"]]
         cfg = dict(CFG, tiers={"A": {"label": "Official", "use": "u"}})
-        page = desk.render(fc, cfg, status, kept, clusters, signposts, trend, 7, NOW)
+        page = desk.render(fc, cfg, status, kept, clusters, signposts, trend, 7, NOW, desk.presence(items, 7, NOW))
         self.assertNotIn("<script> detained", page)   # markup in feed text never reaches the page
         self.assertIn("Uzbekistan security chief", page)
         self.assertIn("sources failed this run", page)
+        self.assertIn("President in official coverage", page)
+
+
+class HealthAndDiplomacyTests(AnalyseTests):
+    def test_health_topic_needs_the_president(self):
+        _, _, (kept, *_ ) = self.run_feeds({
+            "dom": rss([("Mirziyoyev hospitalized, sources claim", "http://1", "", D1, None),
+                        ("Tashkent: 12 workers hospitalized after gas leak", "http://2", "", D1, None)])})
+        self.assertEqual([(k["link"], k["topics"]) for k in kept], [("http://1", ["health"])])
+
+    def test_foreign_government_item_must_name_uzbekistan(self):
+        _, _, (kept, *_ ) = self.run_feeds({
+            "gov": rss([("Lavrov meets Uzbek foreign minister; Russia and Uzbekistan sign plan", "http://1", "", D1, None),
+                        ("Russia and the UN Security Council", "http://2", "", D1, None)])})
+        self.assertEqual([(k["link"], k["outlet"], k["tier"]) for k in kept], [("http://1", "MFA of Russia", "F")])
+
+
+class PresenceTests(unittest.TestCase):
+    def item(self, title, day, tier="A"):
+        return {"title": title, "summary": "", "source_tier": tier, "source_name": "UzA", "source_outlet": "UzA",
+                "link": f"http://{day}", "published": dt.datetime(2026, 12, day, 9, tzinfo=dt.timezone.utc)}
+
+    def test_gap_and_latest(self):
+        items = [self.item("President Mirziyoyev receives minister", 1),
+                 self.item("Weather in Tashkent", 2),
+                 self.item("President Mirziyoyev sends greetings", 3, tier="B"),   # not official: ignored
+                 self.item("Prezident Shavkat Mirziyoyev qurultoyga murojaat", 4)]
+        p = desk.presence(items, 7, NOW)
+        self.assertEqual(p["n"], 2)
+        self.assertEqual(p["last"]["link"], "http://4")
+        self.assertEqual(p["max_gap_days"], 3.0)          # 1 Dec 09:00 -> 4 Dec 09:00; before the first item is feed depth
+        self.assertEqual(p["since_last_days"], 0.1)
+
+    def test_no_official_items(self):
+        p = desk.presence([self.item("Weather", 3)], 7, NOW)
+        self.assertEqual((p["n"], p["last"]), (0, None))
+        self.assertEqual(p["max_gap_days"], 7.0)
 
 
 class ConfigTests(unittest.TestCase):
