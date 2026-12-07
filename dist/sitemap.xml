@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://mezonadvisory.com/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/"/>
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ru/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/"/>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ar/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/"/>
@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/uz/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/"/>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/privacy.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/privacy.html"/>
@@ -52,7 +52,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ru/privacy.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/privacy.html"/>
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ar/privacy.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/privacy.html"/>
@@ -72,7 +72,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/uz/privacy.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/privacy.html"/>
@@ -82,7 +82,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/guides/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/"/>
@@ -92,7 +92,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ru/guides/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/"/>
@@ -102,7 +102,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ar/guides/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/"/>
@@ -112,7 +112,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/uz/guides/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/"/>
@@ -121,8 +121,48 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mezonadvisory.com/guides/"/>
   </url>
   <url>
+    <loc>https://mezonadvisory.com/guides/ifrs-adoption-uzbekistan-transition-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/ifrs-adoption-uzbekistan-transition-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/ifrs-adoption-uzbekistan-transition-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mezonadvisory.com/ar/guides/ifrs-adoption-uzbekistan-transition-guide/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://mezonadvisory.com/uz/guides/ifrs-adoption-uzbekistan-transition-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mezonadvisory.com/guides/ifrs-adoption-uzbekistan-transition-guide/"/>
+  </url>
+  <url>
+    <loc>https://mezonadvisory.com/ru/guides/ifrs-adoption-uzbekistan-transition-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/ifrs-adoption-uzbekistan-transition-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/ifrs-adoption-uzbekistan-transition-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mezonadvisory.com/ar/guides/ifrs-adoption-uzbekistan-transition-guide/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://mezonadvisory.com/uz/guides/ifrs-adoption-uzbekistan-transition-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mezonadvisory.com/guides/ifrs-adoption-uzbekistan-transition-guide/"/>
+  </url>
+  <url>
+    <loc>https://mezonadvisory.com/ar/guides/ifrs-adoption-uzbekistan-transition-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/ifrs-adoption-uzbekistan-transition-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/ifrs-adoption-uzbekistan-transition-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mezonadvisory.com/ar/guides/ifrs-adoption-uzbekistan-transition-guide/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://mezonadvisory.com/uz/guides/ifrs-adoption-uzbekistan-transition-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mezonadvisory.com/guides/ifrs-adoption-uzbekistan-transition-guide/"/>
+  </url>
+  <url>
+    <loc>https://mezonadvisory.com/uz/guides/ifrs-adoption-uzbekistan-transition-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/ifrs-adoption-uzbekistan-transition-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/ifrs-adoption-uzbekistan-transition-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mezonadvisory.com/ar/guides/ifrs-adoption-uzbekistan-transition-guide/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://mezonadvisory.com/uz/guides/ifrs-adoption-uzbekistan-transition-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mezonadvisory.com/guides/ifrs-adoption-uzbekistan-transition-guide/"/>
+  </url>
+  <url>
     <loc>https://mezonadvisory.com/guides/hiring-foreign-employees-uzbekistan-work-permits/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/hiring-foreign-employees-uzbekistan-work-permits/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/hiring-foreign-employees-uzbekistan-work-permits/"/>
@@ -132,7 +172,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ru/guides/hiring-foreign-employees-uzbekistan-work-permits/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/hiring-foreign-employees-uzbekistan-work-permits/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/hiring-foreign-employees-uzbekistan-work-permits/"/>
@@ -142,7 +182,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ar/guides/hiring-foreign-employees-uzbekistan-work-permits/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/hiring-foreign-employees-uzbekistan-work-permits/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/hiring-foreign-employees-uzbekistan-work-permits/"/>
@@ -152,7 +192,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/uz/guides/hiring-foreign-employees-uzbekistan-work-permits/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/hiring-foreign-employees-uzbekistan-work-permits/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/hiring-foreign-employees-uzbekistan-work-permits/"/>
@@ -162,7 +202,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/guides/free-economic-zones-uzbekistan-manufacturing-incentives/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/free-economic-zones-uzbekistan-manufacturing-incentives/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/free-economic-zones-uzbekistan-manufacturing-incentives/"/>
@@ -172,7 +212,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ru/guides/free-economic-zones-uzbekistan-manufacturing-incentives/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/free-economic-zones-uzbekistan-manufacturing-incentives/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/free-economic-zones-uzbekistan-manufacturing-incentives/"/>
@@ -182,7 +222,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ar/guides/free-economic-zones-uzbekistan-manufacturing-incentives/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/free-economic-zones-uzbekistan-manufacturing-incentives/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/free-economic-zones-uzbekistan-manufacturing-incentives/"/>
@@ -192,7 +232,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/uz/guides/free-economic-zones-uzbekistan-manufacturing-incentives/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/free-economic-zones-uzbekistan-manufacturing-incentives/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/free-economic-zones-uzbekistan-manufacturing-incentives/"/>
@@ -202,7 +242,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/guides/vat-refunds-exporters-uzbekistan/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/vat-refunds-exporters-uzbekistan/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/vat-refunds-exporters-uzbekistan/"/>
@@ -212,7 +252,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ru/guides/vat-refunds-exporters-uzbekistan/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/vat-refunds-exporters-uzbekistan/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/vat-refunds-exporters-uzbekistan/"/>
@@ -222,7 +262,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ar/guides/vat-refunds-exporters-uzbekistan/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/vat-refunds-exporters-uzbekistan/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/vat-refunds-exporters-uzbekistan/"/>
@@ -232,7 +272,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/uz/guides/vat-refunds-exporters-uzbekistan/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/vat-refunds-exporters-uzbekistan/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/vat-refunds-exporters-uzbekistan/"/>
@@ -242,7 +282,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/guides/repatriating-dividends-profits-uzbekistan-currency-rules/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/repatriating-dividends-profits-uzbekistan-currency-rules/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/repatriating-dividends-profits-uzbekistan-currency-rules/"/>
@@ -252,7 +292,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ru/guides/repatriating-dividends-profits-uzbekistan-currency-rules/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/repatriating-dividends-profits-uzbekistan-currency-rules/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/repatriating-dividends-profits-uzbekistan-currency-rules/"/>
@@ -262,7 +302,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ar/guides/repatriating-dividends-profits-uzbekistan-currency-rules/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/repatriating-dividends-profits-uzbekistan-currency-rules/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/repatriating-dividends-profits-uzbekistan-currency-rules/"/>
@@ -272,7 +312,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/uz/guides/repatriating-dividends-profits-uzbekistan-currency-rules/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/repatriating-dividends-profits-uzbekistan-currency-rules/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/repatriating-dividends-profits-uzbekistan-currency-rules/"/>
@@ -282,7 +322,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/guides/uzbekistan-residence-permit-investors-directors/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/uzbekistan-residence-permit-investors-directors/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/uzbekistan-residence-permit-investors-directors/"/>
@@ -292,7 +332,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ru/guides/uzbekistan-residence-permit-investors-directors/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/uzbekistan-residence-permit-investors-directors/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/uzbekistan-residence-permit-investors-directors/"/>
@@ -302,7 +342,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ar/guides/uzbekistan-residence-permit-investors-directors/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/uzbekistan-residence-permit-investors-directors/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/uzbekistan-residence-permit-investors-directors/"/>
@@ -312,7 +352,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/uz/guides/uzbekistan-residence-permit-investors-directors/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/uzbekistan-residence-permit-investors-directors/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/uzbekistan-residence-permit-investors-directors/"/>
@@ -322,7 +362,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/guides/open-corporate-bank-account-uzbekistan/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/open-corporate-bank-account-uzbekistan/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/open-corporate-bank-account-uzbekistan/"/>
@@ -332,7 +372,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ru/guides/open-corporate-bank-account-uzbekistan/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/open-corporate-bank-account-uzbekistan/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/open-corporate-bank-account-uzbekistan/"/>
@@ -342,7 +382,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ar/guides/open-corporate-bank-account-uzbekistan/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/open-corporate-bank-account-uzbekistan/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/open-corporate-bank-account-uzbekistan/"/>
@@ -352,7 +392,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/uz/guides/open-corporate-bank-account-uzbekistan/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/open-corporate-bank-account-uzbekistan/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/open-corporate-bank-account-uzbekistan/"/>
@@ -362,7 +402,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/guides/it-park-uzbekistan-tax-incentives-registration/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/it-park-uzbekistan-tax-incentives-registration/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/it-park-uzbekistan-tax-incentives-registration/"/>
@@ -372,7 +412,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ru/guides/it-park-uzbekistan-tax-incentives-registration/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/it-park-uzbekistan-tax-incentives-registration/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/it-park-uzbekistan-tax-incentives-registration/"/>
@@ -382,7 +422,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ar/guides/it-park-uzbekistan-tax-incentives-registration/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/it-park-uzbekistan-tax-incentives-registration/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/it-park-uzbekistan-tax-incentives-registration/"/>
@@ -392,7 +432,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/uz/guides/it-park-uzbekistan-tax-incentives-registration/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/it-park-uzbekistan-tax-incentives-registration/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/it-park-uzbekistan-tax-incentives-registration/"/>
@@ -402,7 +442,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/guides/register-company-uzbekistan/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/register-company-uzbekistan/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/register-company-uzbekistan/"/>
@@ -412,7 +452,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ru/guides/register-company-uzbekistan/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/register-company-uzbekistan/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/register-company-uzbekistan/"/>
@@ -422,7 +462,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ar/guides/register-company-uzbekistan/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/register-company-uzbekistan/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/register-company-uzbekistan/"/>
@@ -432,7 +472,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/uz/guides/register-company-uzbekistan/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/register-company-uzbekistan/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/register-company-uzbekistan/"/>
@@ -442,7 +482,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/guides/tifc-tashkent-international-financial-centre/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/tifc-tashkent-international-financial-centre/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/tifc-tashkent-international-financial-centre/"/>
@@ -452,7 +492,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ru/guides/tifc-tashkent-international-financial-centre/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/tifc-tashkent-international-financial-centre/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/tifc-tashkent-international-financial-centre/"/>
@@ -462,7 +502,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ar/guides/tifc-tashkent-international-financial-centre/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/tifc-tashkent-international-financial-centre/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/tifc-tashkent-international-financial-centre/"/>
@@ -472,7 +512,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/uz/guides/tifc-tashkent-international-financial-centre/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/tifc-tashkent-international-financial-centre/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/tifc-tashkent-international-financial-centre/"/>
@@ -482,7 +522,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/guides/uzbekistan-taxes-foreign-investors/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/uzbekistan-taxes-foreign-investors/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/uzbekistan-taxes-foreign-investors/"/>
@@ -492,7 +532,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ru/guides/uzbekistan-taxes-foreign-investors/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/uzbekistan-taxes-foreign-investors/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/uzbekistan-taxes-foreign-investors/"/>
@@ -502,7 +542,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/ar/guides/uzbekistan-taxes-foreign-investors/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/uzbekistan-taxes-foreign-investors/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/uzbekistan-taxes-foreign-investors/"/>
@@ -512,7 +552,7 @@
   </url>
   <url>
     <loc>https://mezonadvisory.com/uz/guides/uzbekistan-taxes-foreign-investors/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://mezonadvisory.com/guides/uzbekistan-taxes-foreign-investors/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mezonadvisory.com/ru/guides/uzbekistan-taxes-foreign-investors/"/>
