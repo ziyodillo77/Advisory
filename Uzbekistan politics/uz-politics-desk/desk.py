@@ -350,11 +350,20 @@ def render(fc, sources_cfg, status, kept, clusters, signposts, trend, days, now,
             f'<span class="meta">{esc(r["item"]["outlet"])} · tier {esc(r["item"]["tier"])} · {fmt_date(r["item"]["published"])} · matched: {esc(", ".join(r["kw"]))}</span></li>'
             for r in sp[:8])
         pct = round(f["p"] * 100)
+        res = f.get("resolved")
+        if res:   # keep the original probability next to the outcome, for calibration
+            head = f'<span class="pct">{"YES" if res["outcome"] else "NO"}</span>'
+            flag = f'<span class="flag">resolved {esc(res["date"])}; forecast was {pct}%</span>'
+            res_html = (f'<p><b>Outcome:</b> {esc(res["note"])} '
+                        + " · ".join(f'<a href="{esc(u)}" target="_blank" rel="noopener">{esc(urllib.parse.urlparse(u).netloc.replace("www.", ""))}</a>' for u in res.get("sources", []))
+                        + "</p>")
+        else:
+            head, res_html = f'<span class="pct">{pct}%</span>', ""
         fc_rows.append(f"""
         <details class="fc">
-          <summary><span class="pct">{pct}%</span><span class="q">{esc(f["question"])}</span>{flag}</summary>
+          <summary>{head}<span class="q">{esc(f["question"])}</span>{flag}</summary>
           <div class="bar"><span style="width:{pct}%"></span></div>
-          <p><b>Why:</b> {esc(f["why"])}</p>
+          {res_html}<p><b>Why:</b> {esc(f["why"])}</p>
           <p class="meta">Horizon {esc(f["horizon"])} · scored {esc(fc["as_of"])}</p>
           {"<ul class='ev'>" + ev + "</ul>" if ev else "<p class='meta'>No signpost hits in this window.</p>"}
         </details>""")

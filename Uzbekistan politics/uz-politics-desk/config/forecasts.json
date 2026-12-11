@@ -3,13 +3,13 @@
  "method": "Probabilities are analyst judgement as of the date above, from the evidence listed under each question: base rates of the Mirziyoyev era (2016-2026) adjusted for 2026 events. They are NOT computed from the feed. The feed counts signpost hits so you can see when the evidence moves; re-score a question when its signposts fire, and change the date.",
  "briefing": [
   {
-   "title": "4 Dec: ruling party congress renamed UzLiDeP",
-   "text": "UzLiDeP, the president's party, held its second congress in Tashkent on 4 Dec (1,489 participants). CONFIRMED by Gazeta.uz, Kun.uz and Repost.uz: it renamed itself the New Uzbekistan Party ('Yangi O'zbekiston'), adopted a new programme with five priority areas, declared a centrist position and widened its target electorate from business people to other groups. NOT REPORTED as of 14:55 Tashkent time: a new chair, and Saida Mirziyoyeva in any party post. If she is elected chair, it is the clearest succession signal so far: see forecasts f2, f12 and f13. Note: 'Yangi O'zbekiston' is also a state slogan and a newspaper title, so the desk matches only 'New Uzbekistan Party' phrasings.",
+   "title": "4 Dec: Saida Mirziyoyeva elected chair of the renamed ruling party",
+   "text": "At its second congress in Tashkent (1,489 participants), UzLiDeP renamed itself the New Uzbekistan Party ('Yangi O'zbekiston'), adopted a new programme with five priority areas, declared a centrist position and widened its target electorate. It then elected Saida Mirziyoyeva, the president's daughter and head of the Presidential Administration, as its chair, unanimously. CONFIRMED: the official agency UzA reported the nomination; Gazeta.uz, Kun.uz, Spot.uz, Reuters and Interfax reported the election. This is the clearest succession signal so far: f12 resolved YES, f13 (presidential candidate) raised to 45%, f2 raised to 20%. Not established: any statement that she will run for president; her father can run again in 2030.",
    "sources": [
-    "https://kun.uz/news/2026/12/04/ozlidep-nomi-yangi-ozbekistonga-ozgardi-63498",
-    "https://kun.uz/en/news/2026/12/04/uzlidep-changes-its-name-to-new-uzbekistan-party-63499",
-    "https://www.gazeta.uz/ru/2026/12/04/new-uzbekistan-party/",
-    "https://tafs.uz/en/2026/11/27/ozlidep-to-hold-its-next-congress-on-december-4"
+    "https://uza.uz/en/posts/saida-mirziyoyeva-nominated-for-chairperson-of-the-new-uzbekistan-party_950788",
+    "https://www.gazeta.uz/ru/2026/12/04/party-leader/",
+    "https://www.gazeta.uz/en/2026/12/04/saida-mirziyoyeva/",
+    "https://kun.uz/en/news/2026/12/04/saida-mirziyoyeva-elected-to-lead-new-uzbekistan-party-63524"
    ]
   },
   {
@@ -440,8 +440,8 @@
    "id": "f2",
    "question": "Will Saida Mirziyoyeva be named to a formally constitutional post that puts her in the line of succession (Senate chair, PM or a new VP-type post), or be openly named successor, by 31 Dec 2027?",
    "horizon": "2027-12-31",
-   "p": 0.12,
-   "why": "The August 2026 law gave her real power without a line-of-succession post (the Senate chair is acting president). A move would need a Senate seat or a constitutional change; nothing scheduled points to it. Up from about 5% before the law. A party chair post is not in the line of succession, but it would make her the obvious 2030 nominee and would push this up.",
+   "p": 0.2,
+   "why": "Re-scored 4 Dec 2026, from 12%. Party chair is not in the constitutional line of succession (the Senate chair is acting president), so it does not resolve this question. But being elected chair of the ruling party is a public step towards being named successor, and a Senate seat or a new VP-type post would now look less abrupt. Nothing announced points to such a post before 2028.",
    "up": [
     "senate chair",
     "chairman of the senate",
@@ -533,11 +533,28 @@
    "up": [
     "aripov",
     "арипов",
-    "prime minister resign",
-    "отставк правительств",
-    "new prime minister"
+    "prime minister",
+    "премьер-министр",
+    "премьер-министра",
+    "bosh vazir"
    ],
-   "down": []
+   "down": [],
+   "require": [
+    "resign",
+    "dismiss",
+    "relieved of",
+    "stepped down",
+    "steps down",
+    "replaced",
+    "new prime minister",
+    "отставк",
+    "освобожд",
+    "покинул пост",
+    "новый премьер",
+    "iste'fo",
+    "lavozimidan ozod",
+    "yangi bosh vazir"
+   ]
   },
   {
    "id": "f6",
@@ -665,14 +682,24 @@
    "require": [
     "saida",
     "саида"
-   ]
+   ],
+   "resolved": {
+    "outcome": true,
+    "date": "2026-12-04",
+    "note": "Elected chair unanimously at the second congress (about 16:25 Tashkent time), after UzA reported her nomination. Reported by Gazeta.uz, Kun.uz, Spot.uz, Reuters, Interfax. The forecast was 25%: the agenda pointed to a leadership change and the desk under-weighted it.",
+    "sources": [
+     "https://uza.uz/en/posts/saida-mirziyoyeva-nominated-for-chairperson-of-the-new-uzbekistan-party_950788",
+     "https://www.gazeta.uz/ru/2026/12/04/party-leader/",
+     "https://kun.uz/en/news/2026/12/04/saida-mirziyoyeva-elected-to-lead-new-uzbekistan-party-63524"
+    ]
+   }
   },
   {
    "id": "f13",
    "question": "Will Saida Mirziyoyeva be a registered candidate in the next presidential election (due 2030, or earlier if called early)?",
    "horizon": "2030-12-31",
-   "p": 0.2,
-   "why": "The August 2026 law and the Kremlin visit show she is being given national weight. Her father may run again in 2030 under the 2023 constitution, and he could also hand power to a non-family figure. If she becomes party leader at today's congress, I would raise this to about 45%.",
+   "p": 0.45,
+   "why": "Re-scored 4 Dec 2026, from 20%, after she was elected chair of the ruling New Uzbekistan Party (former UzLiDeP), which nominated her father in 2023. Party leadership plus the August 2026 law (head of the Presidential Administration, deputy chair of the Security Council) makes her the obvious nominee if her father does not run. Held below 50% because he can run again in 2030 under the 2023 constitution and is in good health as far as public evidence shows, and because a party post can be a holding role rather than a launch pad.",
    "up": [
     "presidential candidate",
     "run for president",

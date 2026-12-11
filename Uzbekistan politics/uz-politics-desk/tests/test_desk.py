@@ -131,6 +131,15 @@ class AnalyseTests(unittest.TestCase):
         self.assertIn("sources failed this run", page)
         self.assertIn("President in official coverage", page)
 
+    def test_resolved_forecast_shows_outcome_and_original_p(self):
+        items, status, (kept, clusters, signposts, trend) = self.run_feeds({"dom": rss([])})
+        fc = dict(FC, as_of="2026-12-04", method="m", briefing=[])
+        fc["forecasts"] = [dict(FC["forecasts"][0], question="Q?", horizon="2026-12-31", p=0.25, why="w",
+                                resolved={"outcome": True, "date": "2026-12-04", "note": "elected", "sources": ["https://kun.uz/x"]})]
+        page = desk.render(fc, dict(CFG, tiers={}), status, kept, clusters, signposts, trend, 7, NOW)
+        self.assertIn(">YES<", page)
+        self.assertIn("forecast was 25%", page)
+
 
 class HealthAndDiplomacyTests(AnalyseTests):
     def test_health_topic_needs_the_president(self):
