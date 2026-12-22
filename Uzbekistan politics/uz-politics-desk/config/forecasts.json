@@ -1,15 +1,24 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-22",
  "method": "Probabilities are analyst judgement as of the date above, from the evidence listed under each question: base rates of the Mirziyoyev era (2016-2026) adjusted for 2026 events. They are NOT computed from the feed. The feed counts signpost hits so you can see when the evidence moves; re-score a question when its signposts fire, and change the date.",
  "briefing": [
   {
-   "title": "4 Dec: Saida Mirziyoyeva elected chair of the renamed ruling party",
-   "text": "At its second congress in Tashkent (1,489 participants), UzLiDeP renamed itself the New Uzbekistan Party ('Yangi O'zbekiston'), adopted a new programme with five priority areas, declared a centrist position and widened its target electorate. It then elected Saida Mirziyoyeva, the president's daughter and head of the Presidential Administration, as its chair, unanimously. CONFIRMED: the official agency UzA reported the nomination; Gazeta.uz, Kun.uz, Spot.uz, Reuters and Interfax reported the election. This is the clearest succession signal so far: f12 resolved YES, f13 (presidential candidate) raised to 45%, f2 raised to 20%. Not established: any statement that she will run for president; her father can run again in 2030.",
+   "title": "Winter energy crisis is the main domestic risk",
+   "text": "Gas available to the home market is down 12% on last year. Gas exports eastward were suspended for November and December, petrol exports are banned until 1 April 2027, and the Tashkent power plant went back to burning fuel oil on 16 Dec. The energy minister admits planned power cuts, and drivers queue for hours at methane stations. School holidays were extended. The president dismissed his fuel and energy adviser, Bekhzod Normatov, over poor winter preparation (reported 18 Dec). Complaints and scuffles in queues are reported; no protests were found.",
    "sources": [
-    "https://uza.uz/en/posts/saida-mirziyoyeva-nominated-for-chairperson-of-the-new-uzbekistan-party_950788",
-    "https://www.gazeta.uz/ru/2026/12/04/party-leader/",
+    "https://kun.uz/ru/news/2026/12/20/defitsit-topliva-gromkie-ugolovnye-dela-i-uzbekistan-na-g20-novosti-nedeli-65659",
+    "https://kun.uz/en/news/2026/12/18/uzbekistan-suspends-natural-gas-exports-to-prioritize-domestic-supply-in-winter-65440",
+    "https://www.spot.uz/en/2026/12/18/bekhzod-normatov/",
+    "https://timesca.com/uzbekistan-gas-shortage-winter-holidays-schools/"
+   ]
+  },
+  {
+   "title": "Saida Mirziyoyeva now leads the ruling party",
+   "text": "On 4 Dec UzLiDeP renamed itself the New Uzbekistan Party and unanimously elected Saida Mirziyoyeva, the president's daughter and head of the Presidential Administration, as chair. The Justice Ministry re-registered the party and parliament registered its faction by 9 Dec. She then joined her father's meetings at the G20 in Miami. RFE/RL's analysts say there is little doubt she is being prepared as successor; OSW says it is not a foregone conclusion, though no rival is visible. Not established: any statement that she will run for president.",
+   "sources": [
     "https://www.gazeta.uz/en/2026/12/04/saida-mirziyoyeva/",
-    "https://kun.uz/en/news/2026/12/04/saida-mirziyoyeva-elected-to-lead-new-uzbekistan-party-63524"
+    "https://www.rferl.org/a/saida-mirziyoyeva-the-making-of-uzbekistan-s-likely-successor/33917100.html",
+    "https://www.osw.waw.pl/en/publikacje/analyses/2026-12-10/a-one-woman-show-saida-mirziyoyeva-helm-new-uzbekistan"
    ]
   },
   {
@@ -18,24 +27,25 @@
    "sources": [
     "https://kun.uz/en/news/2026/08/14/uzbekistan-adopts-constitutional-law-defining-powers-of-presidential-administration",
     "https://www.rferl.org/a/uzbekistan-s-saida-mirziyoeva-gains-new-powers-fueling-succession-questions/33835766.html",
-    "https://jamestown.substack.com/p/daughter-of-uzbekistans-president"
+    "https://jamestown.substack.com/p/daughter-of-uzbekistans-president",
+    "https://www.osw.waw.pl/en/publikacje/analyses/2026-12-10/a-one-woman-show-saida-mirziyoyeva-helm-new-uzbekistan"
    ]
   },
   {
    "title": "President's health: no credible reports",
-   "text": "Searches in English and Russian on 4 Dec 2026 found no credible 2026 report of illness. Mirziyoyev is 69 and official coverage shows him at work (for example a message to the World Compatriots Congress on 4 Dec). Health matters here because the 2026 law put Saida Mirziyoyeva closer to power while the constitutional successor is still the Senate chair. The desk now tracks two things: health and absence keywords next to the president, and gaps in official coverage of the president, which is the signal that does not depend on rumours. A gap means look, not conclude.",
+   "text": "No credible report of illness in 2026 was found (last checked 22 Dec). Mirziyoyev, 69, travelled to Miami for the G20 (11-15 Dec) and to St Petersburg (21-22 Dec), and the longest gap in official coverage since 4 Dec was under 3 days. The desk tracks health and absence words next to the president, and gaps in official coverage. A gap means look, not conclude.",
    "sources": [
-    "https://kun.uz/news/2026/12/04/shavkat-mirziyoev-biz-uchun-begona-ozbekistonlik-yoq-63471",
-    "https://en.wikipedia.org/wiki/Shavkat_Mirziyoyev"
+    "https://www.gazeta.uz/en/2026/12/14/uzb-us-business-forum/",
+    "https://yep.uz/en/2026/12/mirziyoyev-putin-meeting-st-petersburg-2026/"
    ]
   },
   {
-   "title": "A purge is reaching the security services",
-   "text": "Ozodlik reports that former State Security Service (SGB) chief Abdusalom Azizov was re-detained by special forces on the night of 21-22 Nov 2026, after a criminal case for abuse of office and embezzlement was opened in mid-August. The authorities have not confirmed it. Earlier, energy minister Mirzamakhmudov was fired (27 Jul) and reportedly detained, and the migration agency head was dismissed in September. Interior Ministry deputies were detained in January. New (reported 28-30 Nov 2026): a military court sentenced former SGB deputy chief Gayratulla Yoziev to 15 years and six SGB colonels to 15-17 years for corruption. The first reports cite a human-rights defender; Gazeta.uz, Fergana, Interfax and regional outlets carried it. No official statement was found in this feed.",
+   "title": "Ex-energy minister on trial; security-service purge continues",
+   "text": "Former energy minister Jurabek Mirzamakhmudov (dismissed 27 Jul) is on trial in Tashkent for large-scale embezzlement, fictitious business, abuse of office and forgery, with two co-defendants. The hearings are closed. In late November a military court reportedly sentenced former State Security Service (SGB) deputy chief Gayratulla Yoziev to 15 years and six colonels to 15-17 years. Ozodlik reported ex-SGB chief Abdusalom Azizov re-detained on 21-22 Nov; that is still not officially confirmed, and nothing newer was found by 22 Dec.",
    "sources": [
+    "https://kun.uz/en/news/2026/12/11/criminal-case-against-ex-energy-minister-jurabek-mirzamakhmudov-reaches-court-64427",
     "https://yep.uz/en/2026/11/ozodlik-reports-detention-abdusalom-azizov/",
-    "https://eurasianet.org/uzbekistan-purge-underway-inside-power-ministries",
-    "https://www.intellinews.com/uzbekistan-s-dismissed-energy-minister-reportedly-detained-over-abuse-of-office-embezzlement-allegations-458937/"
+    "https://eurasianet.org/uzbekistan-purge-underway-inside-power-ministries"
    ]
   },
   {
@@ -55,20 +65,21 @@
    ]
   },
   {
-   "title": "Foreign policy: balancing, with more US contact",
-   "text": "Putin invited Mirziyoyev on a state visit in May 2027, conveying the invitation through Saida Mirziyoyeva on 2 Dec. Russian troops held joint drills in Uzbekistan in October. Mirziyoyev attended Trump's Board of Peace in February and keeps inviting Trump to Tashkent. Remittances still depend on Russia (72% in Q1), while returns of Uzbek migrants from Russia are rising.",
+   "title": "Foreign policy: big US deals, then straight to Putin",
+   "text": "Mirziyoyev attended the G20 in Miami as Trump's guest, Uzbekistan's first. The sides announced a $33 billion package of projects (announced, not yet financed), and he signed the Trump Route declaration on 15 Dec and awarded Trump a top state order. On 21 Dec he met Putin in St Petersburg; Uzbekistan chairs the CIS from 1 January 2027. Russian leverage is easing but large: Uzbek workers in Russia fell 31% in a year to 715,000, still more than half of those abroad.",
    "sources": [
-    "https://zamin.uz/en/world/228611-putin-invited-mirziyoyev-to-russia-what-was-discussed-with-saida-mirziyoyeva.html",
-    "https://www.gazeta.uz/en/2026/08/07/us-call/",
-    "https://timesca.com/uzbek-labor-migration-russia-returns/"
+    "https://www.gazeta.uz/en/2026/12/14/uzb-us-business-forum/",
+    "https://www.gazeta.uz/en/2026/12/15/uzbekistan-trump-route-accords/",
+    "https://yep.uz/en/2026/12/mirziyoyev-putin-meeting-st-petersburg-2026/",
+    "https://kun.uz/en/news/2026/12/22/number-of-uzbek-labor-migrants-in-russia-drops-by-31-to-715000-65930"
    ]
   },
   {
    "title": "Calendar ahead",
-   "text": "8 Dec: Constitution Day. Late December: the president's annual address to the Oliy Majlis, which usually announces the next year's reforms and personnel signals. May 2027: planned state visit to Russia. The IMF raised its 2026 growth forecast to 8% and warns the economy is overheating, so watch for price or energy shortages becoming political in winter.",
+   "text": "Any day now: the president's annual address to the Oliy Majlis (last year's was on 26 Dec; no date found for this one). 1 January: Uzbekistan takes the CIS chair. Until 1 April 2027: ban on petrol exports. May 2027: planned state visit to Russia.",
    "sources": [
-    "https://www.gazeta.uz/oz/2026/12/02/imf-report/",
-    "https://thediplomat.com/2026/11/uzbekistans-energy-sector-faces-the-perfect-storm/"
+    "https://kun.uz/ru/news/2026/12/20/defitsit-topliva-gromkie-ugolovnye-dela-i-uzbekistan-na-g20-novosti-nedeli-65659",
+    "https://yep.uz/en/2026/12/mirziyoyev-putin-meeting-st-petersburg-2026/"
    ]
   }
  ],
@@ -307,7 +318,22 @@
     "мигрант",
     "inflyatsiya",
     "elektr energiya",
-    "migrant"
+    "migrant",
+    "fuel shortage",
+    "gas exports",
+    "дефицит топлива",
+    "топливный кризис",
+    "энергокризис",
+    "энергетический кризис",
+    "газовый кризис",
+    "отключения света",
+    "отключения электр",
+    "очереди на заправках",
+    "нехватки газа",
+    "нехватку газа",
+    "экспорт газа",
+    "gaz taqchilligi",
+    "svet o'chir"
    ]
   },
   "info_ops": {
@@ -367,7 +393,7 @@
    "question": "Will Shavkat Mirziyoyev still be president on 31 Dec 2027?",
    "horizon": "2027-12-31",
    "p": 0.93,
-   "why": "He has a term to 2030 under the 2023 constitution, full control of the security services and no organised rival. The residual risk is health or an unplanned transfer, which the 2026 law makes easier to stage. Health check, 4 Dec 2026: no credible report of illness in 2026 (EN/RU search and this feed); he is 69 (born 24 Jul 1957) and keeps a full public schedule, including the 4 Dec congress message. Watch the 'President in official coverage' gaps and cancelled foreign visits, not rumours.",
+   "why": "Unchanged on 22 Dec 2026. He has a term to 2030 under the 2023 constitution, full control of the security services and no organised rival. The residual risk is health or an unplanned transfer, which the 2026 law and his daughter's party post make easier to stage. No credible report of illness: he is 69 (born 24 Jul 1957) and travelled to Miami (11-15 Dec) and St Petersburg (21-22 Dec).",
    "up": [],
    "down": [
     "president's health",
@@ -441,7 +467,7 @@
    "question": "Will Saida Mirziyoyeva be named to a formally constitutional post that puts her in the line of succession (Senate chair, PM or a new VP-type post), or be openly named successor, by 31 Dec 2027?",
    "horizon": "2027-12-31",
    "p": 0.2,
-   "why": "Re-scored 4 Dec 2026, from 12%. Party chair is not in the constitutional line of succession (the Senate chair is acting president), so it does not resolve this question. But being elected chair of the ruling party is a public step towards being named successor, and a Senate seat or a new VP-type post would now look less abrupt. Nothing announced points to such a post before 2028.",
+   "why": "Unchanged on 22 Dec 2026. Party chair is not in the constitutional line of succession (the Senate chair is acting president), so her 4 Dec election does not resolve this. Analysts now openly call her the likely successor, and she joined her father's meetings at the G20, but no official has named her successor and nothing announced points to a Senate seat or a VP-type post.",
    "up": [
     "senate chair",
     "chairman of the senate",
@@ -482,8 +508,8 @@
    "id": "f3",
    "question": "Will at least one more current or former minister-level, deputy-minister-level or security-service chief be reported detained or charged by 31 Mar 2027?",
    "horizon": "2027-03-31",
-   "p": 0.75,
-   "why": "The pattern since January 2026 is one or more such cases every 4 to 8 weeks (Interior deputies in Jan, energy minister in Jul, Azizov in Aug and Nov). The emergency regime runs through 2026 and the Azizov case may pull in associates.",
+   "p": 0.8,
+   "why": "Raised from 75% on 22 Dec 2026. Counts only a NEW person since 4 Dec, so ex-energy minister Mirzamakhmudov (on trial since December, first reported detained in the summer) does not resolve it. Pressure is up: the energy crisis has cost the president's fuel adviser his job, and Kun.uz reports, from a source, that a Finance Ministry department head was detained on drug suspicion on 21 Dec (below the deputy-minister level this question needs).",
    "up": [
     "detained",
     "arrested",
@@ -516,8 +542,8 @@
    "id": "f4",
    "question": "Will a state body or state media officially confirm a criminal case against ex-SGB chief Abdusalom Azizov by 31 Mar 2027?",
    "horizon": "2027-03-31",
-   "p": 0.4,
-   "why": "Tashkent has stayed silent on the energy minister's reported detention for months. Security-service cases are handled quietly and confirmed only at trial, if at all.",
+   "p": 0.42,
+   "why": "Raised slightly from 40% on 22 Dec 2026. The energy minister's case shows the pattern: months of silence after the reported detention, then confirmation when the case reached court (10-11 Dec), with the trial closed. A similar path for Azizov could fall inside the window, but security-service cases are handled more quietly, and no new report on him was found since late November.",
    "up": [
     "azizov",
     "азизов"
@@ -528,8 +554,8 @@
    "id": "f5",
    "question": "Will Prime Minister Abdulla Aripov leave office by 31 Dec 2027?",
    "horizon": "2027-12-31",
-   "p": 0.25,
-   "why": "He has been PM since 2016 and survived the 2024 re-formation of government. Anti-corruption and energy failures raise the odds of cabinet change, but he has stayed through bigger shocks.",
+   "p": 0.3,
+   "why": "Raised from 25% on 22 Dec 2026. He has been PM since 2016 and survived the 2024 re-formation of government, but the winter energy crisis is the kind of failure that gets a cabinet blamed. So far the president has dismissed his own fuel and energy adviser, not ministers, and Aripov was trusted to nominate Saida Mirziyoyeva on 4 Dec.",
    "up": [
     "aripov",
     "арипов",
@@ -561,7 +587,7 @@
    "question": "Will Mirziyoyev make the state visit to Russia by 31 May 2027?",
    "horizon": "2027-05-31",
    "p": 0.8,
-   "why": "Putin's invitation for May 2027 is public and both sides want it. Such visits slip but are rarely cancelled.",
+   "why": "Unchanged on 22 Dec 2026. Putin's invitation for May 2027 is public and both sides want it. The two met in St Petersburg on 21 Dec and discussed the 2027 schedule; the Uzbek readout named no date. The December trip was a working visit, so it does not resolve this. Such visits slip but are rarely cancelled.",
    "up": [
     "state visit to russia",
     "государственный визит в россию",
@@ -577,7 +603,7 @@
    "question": "Will Donald Trump visit Uzbekistan by 31 Dec 2027?",
    "horizon": "2027-12-31",
    "p": 0.15,
-   "why": "Invitations were repeated in February, June and August 2026 with no date. No sitting US president has visited Central Asia since the region's independence.",
+   "why": "Unchanged on 22 Dec 2026. Ties are at a high: G20 guest in Miami, $33 billion of announced projects, the Trump Route declaration, and Uzbekistan's highest order for Trump. But no visit date or acceptance was found, and no sitting US president has visited Central Asia since the region's independence.",
    "up": [
     "trump visit",
     "trump to visit",
@@ -603,8 +629,8 @@
    "id": "f9",
    "question": "Will there be unrest on the scale of Karakalpakstan 2022 (deaths, or a declared state of emergency in a region) by 31 Dec 2027?",
    "horizon": "2027-12-31",
-   "p": 0.06,
-   "why": "One such episode in ten years. Triggers to watch are winter energy and gas shortages, migrant returns from Russia and price spikes. The state's control capacity is high.",
+   "p": 0.08,
+   "why": "Raised from 6% on 22 Dec 2026. One such episode in ten years, but a listed trigger is now active: gas and petrol shortages, planned power cuts and long queues in midwinter. Reports so far describe complaints and scuffles in queues, not protests. The state's control capacity is high.",
    "up": [
     "protest",
     "unrest",
@@ -639,7 +665,7 @@
    "question": "Will the president's annual address to the Oliy Majlis be delivered by 31 Jan 2027 and announce a named governance or anti-corruption reform package?",
    "horizon": "2027-01-31",
    "p": 0.85,
-   "why": "The address is held almost every December and sets the next year's agenda. 2026 itself was framed through the anti-corruption 'emergency'.",
+   "why": "Unchanged on 22 Dec 2026. The address had not been delivered and no date was found; last year's was on 26 Dec. It sets the next year's agenda, and this one is likely to have to answer for the energy crisis.",
    "up": [
     "address to the oliy majlis",
     "послание олий мажлис",
@@ -699,7 +725,7 @@
    "question": "Will Saida Mirziyoyeva be a registered candidate in the next presidential election (due 2030, or earlier if called early)?",
    "horizon": "2030-12-31",
    "p": 0.45,
-   "why": "Re-scored 4 Dec 2026, from 20%, after she was elected chair of the ruling New Uzbekistan Party (former UzLiDeP), which nominated her father in 2023. Party leadership plus the August 2026 law (head of the Presidential Administration, deputy chair of the Security Council) makes her the obvious nominee if her father does not run. Held below 50% because he can run again in 2030 under the 2023 constitution and is in good health as far as public evidence shows, and because a party post can be a holding role rather than a launch pad.",
+   "why": "Unchanged on 22 Dec 2026 (raised from 20% on 4 Dec, when she was elected chair of the ruling party). Party leadership plus the August 2026 law makes her the obvious nominee if her father does not run, and RFE/RL's analysts see little doubt she is being prepared. Held below 50% because he can run again in 2030, and OSW notes her succession is not a foregone conclusion.",
    "up": [
     "presidential candidate",
     "run for president",
@@ -731,8 +757,8 @@
    "id": "f14",
    "question": "By 30 Jun 2027, will an official Uzbek source acknowledge a health problem of the president, or will he be absent from official coverage for 14 or more days in a row?",
    "horizon": "2027-06-30",
-   "p": 0.07,
-   "why": "No credible health reports in 2026 and a dense public schedule. Base rate for a 69-year-old leader over seven months is low but not negligible, and Central Asian states hide illness until it is impossible (Karimov 2016: officials admitted a hospitalisation but not its gravity until they announced his death). So official acknowledgement is a late signal; the leading signals are gaps in official coverage, cancelled visits and rumours on foreign or exile outlets, which this question tracks through signposts.",
+   "p": 0.05,
+   "why": "Lowered from 7% on 22 Dec 2026. He made two foreign trips in two weeks (Miami, St Petersburg), and the longest gap in official coverage since 4 Dec was under 3 days. The residual reflects his age (69) and the habit of Central Asian states of hiding illness (Karimov 2016). Leading signals: gaps in official coverage, cancelled visits, reports in foreign or exile outlets.",
    "up": [
     "president's health",
     "health of the president",

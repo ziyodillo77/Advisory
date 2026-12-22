@@ -1,6 +1,6 @@
 # Uzbekistan Politics Desk
 
-A local tool that reads 32 rated sources on Uzbek politics (news, official, diplomatic, security-service and think-tank), groups the same story across outlets and languages (EN / RU / UZ), and labels how well each story is confirmed. It also tracks the warning signs ("signposts") for a dated set of forecasts. Python 3.9+ standard library only, so there is nothing to install.
+A local tool that reads 34 rated sources on Uzbek politics (news, official, diplomatic, security-service and think-tank), groups the same story across outlets and languages (EN / RU / UZ), and labels how well each story is confirmed. It also tracks the warning signs ("signposts") for a dated set of forecasts. Python 3.9+ standard library only, so there is nothing to install.
 
 ## Run
 
