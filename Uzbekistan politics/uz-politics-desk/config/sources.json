@@ -323,6 +323,24 @@
    "query": "Мирзиёев (здоровье OR болезнь OR госпитализирован OR лечение OR больница OR \"не появлялся\")",
    "hl": "ru",
    "gl": "RU"
+  },
+  {
+   "id": "energy_ru",
+   "name": "Google News: энергокризис в Узбекистане (RU)",
+   "tier": "E",
+   "lang": "ru",
+   "kind": "gnews",
+   "query": "Узбекистан (\"дефицит газа\" OR \"топливный кризис\" OR энергокризис OR \"отключения света\" OR \"очереди на заправках\")",
+   "hl": "ru",
+   "gl": "RU"
+  },
+  {
+   "id": "energy_en",
+   "name": "Google News: Uzbek energy shortages (EN)",
+   "tier": "E",
+   "lang": "en",
+   "kind": "gnews",
+   "query": "Uzbekistan (\"gas shortage\" OR \"power outages\" OR \"energy crisis\" OR \"fuel shortage\" OR \"gas exports\")"
   }
  ],
  "outlet_tiers": {
@@ -387,7 +405,12 @@
   "Inbusiness.kz": "B",
   "TRT Russian": "C",
   "Interfax": "C",
-  "Kabar / KirTAG": "C"
+  "Kabar / KirTAG": "C",
+  "U.S. Embassy in Uzbekistan (.gov)": "F",
+  "OSW Ośrodek Studiów Wschodnich": "T",
+  "IntelliNews": "D",
+  "Al-Monitor": "D",
+  "CentralAsia.media": "D"
  },
  "aliases": {
   "_note": "Outlet name as a feed prints it -> canonical name.",
