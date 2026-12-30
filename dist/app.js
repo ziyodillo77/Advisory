@@ -1218,3 +1218,6 @@ function showToast(message) {
     setTimeout(() => toast.remove(), 300);
   }, 4500);
 }
+
+// Keep the footer copyright year current between site builds.
+document.querySelectorAll('.copy-year').forEach(el => { el.textContent = new Date().getFullYear(); });

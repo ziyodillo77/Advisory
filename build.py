@@ -211,6 +211,8 @@ def apply_contacts(src):
     }
     for k, v in tokens.items():
         src = src.replace(k, v)
+    # Footer year: the build year, and app.js keeps it current between builds.
+    src = re.sub(r"&copy; 20\d\d", f'&copy; <span class="copy-year">{date.today().year}</span>', src)
     same_as = [u for u in (tokens["{{INSTAGRAM_URL}}"], tokens["{{TELEGRAM_URL}}"]) if u != "#"]
     src = src.replace('"sameAs": "{{SAME_AS}}"', '"sameAs": ' + json.dumps(same_as))
     hidden = [f"no-{k}" for k in ("telegram", "instagram", "whatsapp", "phone", "email") if not c[k]]
