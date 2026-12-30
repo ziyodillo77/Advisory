@@ -1,0 +1,4 @@
+# The site is prebuilt by build.py; Netlify serves dist/ as it is.
+[build]
+  publish = "dist"
+  command = ""
