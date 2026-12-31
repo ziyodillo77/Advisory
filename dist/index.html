@@ -112,6 +112,7 @@
           <li><a href="#formation" class="nav-item">Company Formation</a></li>
           <li><a href="#about" class="nav-item">About Us</a></li>
           <li><a href="#news" class="nav-item">Regulatory Insights</a></li>
+          <li><a href="/guides/" class="nav-item">Guides</a></li>
           <li><a href="#faq" class="nav-item">FAQ</a></li>
         </ul>
       </nav>
@@ -1353,7 +1354,7 @@
 
       <!-- Input Form -->
       <form class="chat-input-bar" id="chatInputForm">
-        <input type="text" id="chatInputField" placeholder="Type your inquiry or WhatsApp/Telegram..." autocomplete="off" required>
+        <input type="text" id="chatInputField" aria-label="Your message" placeholder="Type your inquiry or WhatsApp/Telegram..." autocomplete="off" required>
         <button type="submit" class="chat-send-btn" aria-label="Send message">
           <i class="fa-solid fa-paper-plane"></i>
         </button>
@@ -1362,7 +1363,7 @@
   </aside>
 
   <!-- BOOKING / STRATEGY CALL MODAL -->
-  <dialog class="custom-modal" id="consultModal">
+  <dialog class="custom-modal" id="consultModal" aria-labelledby="modalTitle">
     <div class="modal-dialog-content">
       <div class="modal-header">
         <div class="modal-title-group">

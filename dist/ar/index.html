@@ -112,6 +112,7 @@
           <li><a href="#formation" class="nav-item">تأسيس الشركات</a></li>
           <li><a href="#about" class="nav-item">من نحن</a></li>
           <li><a href="#news" class="nav-item">المستجدات التنظيمية</a></li>
+          <li><a href="/ar/guides/" class="nav-item">الأدلة</a></li>
           <li><a href="#faq" class="nav-item">الأسئلة الشائعة</a></li>
         </ul>
       </nav>
@@ -1353,7 +1354,7 @@
 
       <!-- Input Form -->
       <form class="chat-input-bar" id="chatInputForm">
-        <input type="text" id="chatInputField" placeholder="اكتب استفسارك أو رقم واتساب/تيليجرام..." autocomplete="off" required>
+        <input type="text" id="chatInputField" aria-label="رسالتك" placeholder="اكتب استفسارك أو رقم واتساب/تيليجرام..." autocomplete="off" required>
         <button type="submit" class="chat-send-btn" aria-label="إرسال">
           <i class="fa-solid fa-paper-plane"></i>
         </button>
@@ -1362,7 +1363,7 @@
   </aside>
 
   <!-- BOOKING / STRATEGY CALL MODAL -->
-  <dialog class="custom-modal" id="consultModal">
+  <dialog class="custom-modal" id="consultModal" aria-labelledby="modalTitle">
     <div class="modal-dialog-content">
       <div class="modal-header">
         <div class="modal-title-group">

@@ -30,13 +30,13 @@
   --primary-blue: #1E40AF;
   --primary-blue-hover: #1D4ED8;
   --primary-blue-light: #3B82F6;
-  --accent-gold: #B4822B;
+  --accent-gold: #946A1C;
   --accent-gold-light: #D4AF37;
   --accent-gold-bg: #FEF9C3;
-  --accent-emerald: #059669;
+  --accent-emerald: #047857;
   --accent-emerald-light: #10B981;
   --accent-emerald-bg: #D1FAE5;
-  --whatsapp-color: #25D366;
+  --whatsapp-color: #15803D;
   --telegram-color: #0088cc;
   --instagram-color: #E1306C;
   --danger: #DC2626;
@@ -623,7 +623,7 @@ input, select, textarea {
 }
 
 .wa-chip:hover {
-  background: #25D366;
+  background: var(--whatsapp-color);
   color: #FFFFFF;
 }
 
@@ -1856,8 +1856,8 @@ section {
 }
 
 .wa-hover:hover {
-  background: #25D366;
-  border-color: #25D366;
+  background: var(--whatsapp-color);
+  border-color: var(--whatsapp-color);
   color: #FFFFFF;
 }
 
@@ -4274,4 +4274,30 @@ a.lang-btn[aria-current="page"] {
 @media (max-width: 480px) {
   .guide-cta { padding: 1.5rem; }
   .guide-cta-actions .btn { width: 100%; justify-content: center; }
+}
+
+
+/* ===================================================================
+   UI REVIEW FIXES (Dec 2026): tap targets, layering, mobile form
+   =================================================================== */
+/* Keep the chat button clear of the hosting badge in the bottom corner */
+.chat-widget-wrapper { bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px)); }
+
+/* Decorative hero glows sit behind the content, not over the headline */
+.hero-glow { z-index: 0; }
+.hero-grid { position: relative; z-index: 1; }
+
+/* Round firm mark stays round on narrow screens */
+.exec-avatar { flex-shrink: 0; aspect-ratio: 1 / 1; }
+
+/* Tap targets: at least 24px, 44px where space allows */
+.lang-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.5rem; }
+.news-action { min-height: 44px; }
+.footer-col ul li a { display: inline-flex; align-items: center; min-height: 32px; }
+.footer-legal-links a { display: inline-flex; align-items: center; min-height: 32px; }
+
+/* Booking form: one column and 16px text on phones (stops iOS zoom) */
+@media (max-width: 640px) {
+  .consult-form .form-row { flex-direction: column; gap: 0; }
+  .form-control, input, select, textarea { font-size: 16px; }
 }
