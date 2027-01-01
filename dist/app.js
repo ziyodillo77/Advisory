@@ -1056,7 +1056,7 @@ function initConsultationModal() {
   const formationBtn = document.getElementById('startFormationModalBtn');
   if (formationBtn) formationBtn.addEventListener('click', () => openConsultModal(SERVICES.formation));
 
-  document.querySelectorAll('.card-action-btn').forEach(btn => {
+  document.querySelectorAll('[data-service]').forEach(btn => {
     btn.addEventListener('click', () => openConsultModal(SERVICES[btn.getAttribute('data-service')]));
   });
 

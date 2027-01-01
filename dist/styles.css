@@ -1093,6 +1093,10 @@ section {
   border-color: var(--primary-blue);
 }
 
+.service-more {
+  margin-bottom: 0.6rem;
+}
+
 /* ===================================================================
    INTERACTIVE TOOLS SUITE (EVERYDAY BENEFIT)
    =================================================================== */
@@ -3198,6 +3202,10 @@ section {
   font-size: 0.75rem;
   color: var(--text-muted);
   margin-top: 1rem;
+}
+
+.tifc-footnote a {
+  text-decoration: underline;
 }
 
 .tifc-steps ol {

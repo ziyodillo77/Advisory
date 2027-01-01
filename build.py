@@ -51,7 +51,7 @@ LANGS = {
     "uz": {"dir": "ltr", "prefix": "uz/", "og": "uz_UZ"},
 }
 
-PAGES = ["index.html", "privacy.html", "tifc.html"]
+PAGES = ["index.html", "privacy.html", "tifc.html", "accounting-tax-uzbekistan.html"]
 
 # Investor guides: every folder guides/<slug>/ with en/ru/ar/uz .html files, each starting with a
 # metadata comment (title, description, tag, minutes, published, updated). New guides are picked up
@@ -182,7 +182,7 @@ def seo_block(lang, page):
 def localize_links(src, lang, page):
     prefix = LANGS[lang]["prefix"]
     # Internal page links (not the language switcher, which carries hreflang)
-    src = re.sub(r'href="/(privacy|tifc)\.html"', lambda m: f'href="/{prefix}{m.group(1)}.html"', src)
+    src = re.sub(r'href="/(privacy|tifc|accounting-tax-uzbekistan)\.html"', lambda m: f'href="/{prefix}{m.group(1)}.html"', src)
     src = re.sub(r'href="/"(?!\s+hreflang)', f'href="/{prefix}"', src)
     src = re.sub(r'href="/(guides/|#)', lambda m: f'href="/{prefix}{m.group(1)}', src)
 
@@ -336,6 +336,7 @@ def render_source(page, lang):
     if page.startswith("guides/"):
         return render_guide_source(page, lang)
     src = (ROOT / page).read_text(encoding="utf-8")
+    src = re.sub(r"<!--GUIDE-CARD:([\w-]+)-->", lambda m: guide_card(m.group(1), lang), src)
     return src.replace("<!--GUIDE-CARDS-->", guide_cards(lang, HOME_GUIDES))
 
 
