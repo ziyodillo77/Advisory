@@ -411,8 +411,8 @@ function initFormationEstimator() {
       name: t("Foreign Enterprise LLC (ИП ООО)"),
       sub: t("100% Foreign Capital Owned Subsidiary (Popular with GCC & Global Investors)"),
       timeline: t("5 - 7 Business Days"),
-      minCapital: t("No general statutory minimum (400M UZS ≈ $34k required for preferential Foreign Enterprise status)"),
-      govtFee: t("Approx. 1.2M UZS (≈ $100 state registration duty)"),
+      minCapital: t("None for an ordinary LLC, even if 100% foreign-owned. Foreign Enterprise (ИП ООО) status needs 400M UZS (≈ $32,500), or 200M UZS in Karakalpakstan and Khorezm"),
+      govtFee: t("440,000 UZS (≈ $36), or 10% less if you file it yourself on my.gov.uz"),
       taxes: t("15% CIT, 12% VAT, 10% withholding tax on dividends paid abroad (can be reduced under Double Tax Treaties with the UAE, Saudi Arabia and others)"),
       bankAccounts: t("Corporate USD, EUR, UZS, AED multi-currency accounts with remote online banking"),
       keyDocs: [
@@ -429,8 +429,8 @@ function initFormationEstimator() {
       sub: t("General Limited Liability Company"),
       timeline: t("2 - 3 Business Days"),
       minCapital: t("Flexible (No statutory minimum required)"),
-      govtFee: t("Approx. 340,000 UZS (≈ $29)"),
-      taxes: t("15% Corporate Income Tax or 4% Turnover Tax (if annual revenue is under 1 Billion UZS)"),
+      govtFee: t("440,000 UZS (≈ $36), or 10% less if you file it yourself on my.gov.uz"),
+      taxes: t("15% Corporate Income Tax or 4% Turnover Tax (if annual revenue is up to 5.28 billion UZS)"),
       bankAccounts: t("Local multi-currency commercial bank account"),
       keyDocs: [
         t("Passports of founders / directors"),
@@ -480,7 +480,7 @@ function initFormationEstimator() {
       sub: t("Non-Commercial Liaison Office of Foreign Parent"),
       timeline: t("10 - 15 Business Days"),
       minCapital: t("N/A (Operates on funding from foreign head office)"),
-      govtFee: t("Approx. $800 - $1,000 USD state accreditation fee"),
+      govtFee: t("21.12M UZS (≈ $1,720) state accreditation fee"),
       taxes: t("Exempt from Corporate Income Tax on non-commercial activities; subject to local payroll taxes on staff"),
       bankAccounts: t("Special foreign currency accounts for financing representative activities"),
       keyDocs: [
