@@ -987,26 +987,26 @@ function initLiveChat() {
 
     // Order matters: specific topics first, generic "tax" last.
     if (has(q, ['tifc', 'txmm', 'тмфц', 'financial centre', 'financial center', 'english law', 'common law', 'tax holiday', 'tax vacation', 'финансовый центр', 'английское право', 'moliya markazi', 'ingliz huquqi', 'المركز المالي', 'مركز طشقند', 'القانون الإنجليزي'])) {
-      return '🏛️ ' + t('<strong>Tashkent International Financial Centre (TIFC)</strong>:<br>• English &amp; Welsh common law plus an independent commercial court with English-language proceedings<br>• Tax incentives until <strong>1 January 2076</strong><br>• 0% CIT &amp; social tax on Islamic banking, fund management, insurance brokerage &amp; securities services<br>• 0% PIT for foreign staff, 7% for residents<br>• Capital gains on securities exempt; 5-year visas, no work permits') +
+      return t('<strong>Tashkent International Financial Centre (TIFC)</strong>:<br>• English &amp; Welsh common law plus an independent commercial court with English-language proceedings<br>• Tax incentives until <strong>1 January 2076</strong><br>• 0% CIT &amp; social tax on Islamic banking, fund management, insurance brokerage &amp; securities services<br>• 0% PIT for foreign staff, 7% for residents<br>• Capital gains on securities exempt; 5-year visas, no work permits') +
         `<br><a href="#tifc" class="chat-link">${t('See full TIFC incentives →')}</a>`;
     }
     if (has(q, ['it park', 'itpark', 'айти', 'ит парк', 'software', 'tech', 'dasturiy'])) {
-      return '💻 ' + t('<strong>IT Park Uzbekistan</strong> grants 0% Corporate Tax, 0% VAT on export services, 0% customs duties on equipment, and a reduced 7.5% employee income tax until 2040. Residents pay 1% of revenue to the IT Park Directorate. We can prepare your business plan and residency application.');
+      return t('<strong>IT Park Uzbekistan</strong> grants 0% Corporate Tax, 0% VAT on export services, 0% customs duties on equipment, and a reduced 7.5% employee income tax until 2040. Residents pay 1% of revenue to the IT Park Directorate. We can prepare your business plan and residency application.');
     }
     if (has(q, ['islamic', 'shariah', 'sharia', 'arab', 'gcc', 'sukuk', 'murabaha', 'ислам', 'шариат', 'islom', 'إسلامي', 'الخليج', 'شريعة', 'الشريعة'])) {
-      return '🌙 ' + t('<strong>Mezon Advisory</strong> specializes in Islamic finance advisory for Gulf/Arab investors (UAE, Saudi Arabia, Qatar). We assist with Double Tax Treaty relief, Murabaha structuring, Shariah-compliant joint ventures, and TIFC licensing, where Islamic banking services enjoy 0% corporate tax until 2076.');
+      return t('<strong>Mezon Advisory</strong> specializes in Islamic finance advisory for Gulf/Arab investors (UAE, Saudi Arabia, Qatar). We assist with Double Tax Treaty relief, Murabaha structuring, Shariah-compliant joint ventures, and TIFC licensing, where Islamic banking services enjoy 0% corporate tax until 2076.');
     }
     if (has(q, ['register', 'registration', 'formation', 'open company', 'set up', 'setup', 'llc', 'регистрац', 'открыть компан', 'ооо', 'kompaniya', 'ochish', 'تأسيس', 'شركة'])) {
-      return '🏢 ' + t('To register a company in Uzbekistan, we usually recommend a <strong>Foreign Enterprise LLC</strong>. Setup takes 5–7 business days and can be handled 100% remotely via Power of Attorney. Would you like us to review your required documents?');
+      return t('To register a company in Uzbekistan, we usually recommend a <strong>Foreign Enterprise LLC</strong>. Setup takes 5–7 business days and can be handled 100% remotely via Power of Attorney. Would you like us to review your required documents?');
     }
     if (has(q, ['audit', 'ifrs', 'nas', 'мсфо', 'аудит', 'mhxs', 'تدقيق'])) {
-      return '📑 ' + t('We provide statutory audits, NAS-to-IFRS conversion and internal control diagnostics. Try the free Audit Readiness Diagnostic in our tools section, or request an audit proposal.');
+      return t('We provide statutory audits, NAS-to-IFRS conversion and internal control diagnostics. Try the free Audit Readiness Diagnostic in our tools section, or request an audit proposal.');
     }
     if (has(q, ['speak', 'advisor', 'call', 'contact', 'telegram', 'whatsapp', 'phone', 'связ', 'консульт', 'позвон', 'контакт', "bog'lan", 'maslahatchi', 'aloqa', 'تواصل', 'اتصال', 'مستشار'])) {
-      return '👤 ' + t('Connect directly with our advisory team:') + '<br>' + contactLines;
+      return t('Connect directly with our advisory team:') + '<br>' + contactLines;
     }
     if (has(q, ['tax', 'vat', 'rate', 'cit', 'налог', 'ндс', 'soliq', 'qqs', 'ضرائب', 'ضريبة'])) {
-      return '📊 ' + t('Standard Uzbekistan tax rates (2026):<br>• Corporate Income Tax: <strong>15%</strong><br>• VAT: <strong>12%</strong><br>• Employee PIT: <strong>12%</strong><br>• Employer Social Tax: <strong>12%</strong><br>Special regimes: <strong>IT Park</strong> (0% CIT, 7.5% PIT) and <strong>TIFC</strong> (0% CIT on qualifying financial services until 2076).');
+      return t('Standard Uzbekistan tax rates (2026):<br>• Corporate Income Tax: <strong>15%</strong><br>• VAT: <strong>12%</strong><br>• Employee PIT: <strong>12%</strong><br>• Employer Social Tax: <strong>12%</strong><br>Special regimes: <strong>IT Park</strong> (0% CIT, 7.5% PIT) and <strong>TIFC</strong> (0% CIT on qualifying financial services until 2076).');
     }
     return t('Thank you for reaching out! Our advisory team will review your message: "{msg}". For an instant reply, message us directly:',
       { msg: `<em>${escapeHtml(userQuery)}</em>` }) + '<br>' + contactLines;
@@ -1036,7 +1036,7 @@ function initLiveChat() {
   }
 
   quickChips.forEach(chip => {
-    chip.addEventListener('click', () => handleQuery(chip.textContent.replace(/^\S+\s/, '')));
+    chip.addEventListener('click', () => handleQuery(chip.textContent.trim()));
   });
 }
 

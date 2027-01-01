@@ -37,7 +37,7 @@
   --accent-emerald-light: #10B981;
   --accent-emerald-bg: #D1FAE5;
   --whatsapp-color: #15803D;
-  --telegram-color: #0088cc;
+  --telegram-color: #0077B3;
   --instagram-color: #E1306C;
   --danger: #DC2626;
 
@@ -441,14 +441,14 @@ input, select, textarea {
 }
 
 .btn-gold {
-  background: linear-gradient(135deg, #D97706, #B4822B);
+  background: linear-gradient(135deg, #A16207, var(--accent-gold));
   color: #FFFFFF;
   font-weight: 700;
   box-shadow: 0 4px 14px rgba(180, 130, 43, 0.25);
 }
 
 .btn-gold:hover {
-  background: linear-gradient(135deg, #F59E0B, #D97706);
+  background: linear-gradient(135deg, #B45309, #A16207);
   box-shadow: 0 6px 18px rgba(180, 130, 43, 0.35);
   transform: translateY(-2px);
 }
@@ -608,12 +608,12 @@ input, select, textarea {
 }
 
 .tg-chip {
-  color: #0088cc;
+  color: var(--telegram-color);
   border: 1px solid rgba(0, 136, 204, 0.35);
 }
 
 .tg-chip:hover {
-  background: #0088cc;
+  background: var(--telegram-color);
   color: #FFFFFF;
 }
 
@@ -1277,22 +1277,36 @@ section {
   box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.15);
 }
 
-/* Custom Slider */
+/* Custom Slider: thin track inside a 40px touch area */
 .custom-slider {
   width: 100%;
-  height: 8px;
-  background: #E2E8F0;
-  border-radius: 4px;
+  display: block;
+  height: 40px;
+  margin: -0.5rem 0;
+  background: transparent;
   outline: none;
   -webkit-appearance: none;
   appearance: none;
   cursor: pointer;
 }
 
+.custom-slider::-webkit-slider-runnable-track {
+  height: 8px;
+  background: #E2E8F0;
+  border-radius: 4px;
+}
+
+.custom-slider::-moz-range-track {
+  height: 8px;
+  background: #E2E8F0;
+  border-radius: 4px;
+}
+
 .custom-slider::-webkit-slider-thumb {
   -webkit-appearance: none;
-  width: 20px;
-  height: 20px;
+  width: 28px;
+  height: 28px;
+  margin-top: -10px;
   border-radius: 50%;
   background: var(--accent-gold);
   border: 2px solid #FFFFFF;
@@ -1403,13 +1417,14 @@ section {
 }
 
 .text-danger { color: #DC2626 !important; }
-.text-success { color: #059669 !important; }
+.text-success { color: var(--accent-emerald) !important; }
 .text-gold { color: #92400E !important; }
 .text-emerald { color: #047857 !important; font-size: 1.15rem !important; }
-.text-free { color: #059669 !important; font-weight: 800; }
+.text-free { color: var(--accent-emerald) !important; font-weight: 800; }
 
 .highlight-savings {
   background: #D1FAE5 !important;
+  color: var(--text-secondary);
   border: 1px solid #A7F3D0;
 }
 
@@ -1606,7 +1621,7 @@ section {
   font-family: var(--font-serif);
   font-size: 2.2rem;
   font-weight: 700;
-  color: #CBD5E1;
+  color: var(--text-muted);
   line-height: 1;
   margin-bottom: 0.5rem;
 }
@@ -1862,8 +1877,8 @@ section {
 }
 
 .tg-hover:hover {
-  background: #0088cc;
-  border-color: #0088cc;
+  background: var(--telegram-color);
+  border-color: var(--telegram-color);
   color: #FFFFFF;
 }
 
@@ -2045,7 +2060,7 @@ section {
   font-weight: 600;
 }
 
-.rate-item .trend.up { color: #059669; }
+.rate-item .trend.up { color: var(--accent-emerald); }
 .rate-item .trend.down { color: #DC2626; }
 .rate-item .trend.neutral { color: var(--accent-gold); }
 
@@ -2403,6 +2418,7 @@ section {
   right: 0;
   width: 380px;
   height: 520px;
+  max-height: calc(100dvh - 11rem - env(safe-area-inset-bottom, 0px));
   background: #FFFFFF;
   border: 1.5px solid var(--border-gold);
   border-radius: var(--radius-xl);
@@ -3479,7 +3495,7 @@ section {
 }
 
 .chat-link.tg { color: var(--telegram-color); }
-.chat-link.wa { color: #128C7E; }
+.chat-link.wa { color: var(--whatsapp-color); }
 .chat-link.ig { color: var(--instagram-color); }
 
 .typing-dots {
@@ -3983,7 +3999,7 @@ a.lang-btn[aria-current="page"] {
    =================================================================== */
 .main-header .nav-container {
   max-width: 1440px;
-  gap: 2.5rem;
+  gap: 1.5rem;
 }
 
 .nav-item {
@@ -4008,7 +4024,7 @@ a.lang-btn[aria-current="page"] {
   }
 
   .nav-links {
-    gap: 2rem;
+    gap: 1.25rem;
   }
 
   .nav-item {
@@ -4293,6 +4309,14 @@ a.lang-btn[aria-current="page"] {
 /* Tap targets: at least 24px, 44px where space allows */
 .lang-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.5rem; }
 .news-action { min-height: 44px; }
+.top-link { min-height: 44px; }
+.nav-actions > button { min-width: 44px; min-height: 44px; }
+.filter-btn, .quick-chip, .btn-sm { min-height: 40px; }
+.link-btn { display: inline-flex; align-items: center; min-height: 40px; }
+.chat-header-actions { gap: 0; }
+.chat-avatar { flex-shrink: 0; }
+.quick-chip i { margin-inline-end: 0.2rem; }
+.header-tg-link, .header-wa-link, .chat-close-btn { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; }
 .footer-col ul li a { display: inline-flex; align-items: center; min-height: 32px; }
 .footer-legal-links a { display: inline-flex; align-items: center; min-height: 32px; }
 
@@ -4309,4 +4333,38 @@ a.lang-btn[aria-current="page"] {
 .simple-header .container { display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap; }
 .simple-header .brand-logo { margin-inline-end: auto; }
 .table-swipe-hint { display: none; font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center; }
-@media (max-width: 768px) { .table-swipe-hint { display: block; } }
+@media (min-width: 641px) and (max-width: 768px) { .table-swipe-hint { display: block; } }
+
+/* Header: the chat button is icon-only (the floating chat button has the label) */
+#openChatQuickBtn span { display: none; }
+
+/* Russian and Uzbek labels are longer: smaller menu text, booking label on two lines */
+@media (min-width: 1400px) {
+  :is(:lang(ru), :lang(uz)) .nav-item { font-size: 0.85rem; }
+  :is(:lang(ru), :lang(uz)) .nav-actions .btn-primary { max-width: 11rem; padding-block: 0.3rem; white-space: normal; line-height: 1.25; text-align: start; }
+}
+
+/* Long Russian and Uzbek buttons wrap instead of pushing the page sideways */
+@media (max-width: 480px) {
+  .btn-lg { white-space: normal; }
+  .tool-actions-bar { flex-wrap: wrap; }
+  .secure-badge { hyphens: auto; }
+}
+
+/* Guide tables on phones: tighter cells so more fits before sideways scrolling */
+@media (max-width: 640px) {
+  .guide-article table { font-size: 0.8rem; }
+  .guide-article th, .guide-article td { padding: 0.5rem 0.4rem; hyphens: auto; }
+}
+
+/* Comparison table on phones: row title on its own line, three equal columns below */
+@media (max-width: 640px) {
+  .tifc-compare-wrap { padding: 1rem; }
+  .tifc-compare { display: block; min-width: 0; font-size: 0.8rem; }
+  .tifc-compare thead, .tifc-compare tbody { display: block; }
+  .tifc-compare tr { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-bottom: 1px solid var(--border-subtle); }
+  .tifc-compare th, .tifc-compare td { padding: 0.5rem; border-bottom: none; overflow-wrap: break-word; hyphens: auto; }
+  .tifc-compare thead th { font-size: 0.7rem; letter-spacing: 0; text-transform: none; }
+  .tifc-compare thead th:first-child { display: none; }
+  .tifc-compare tbody th { grid-column: 1 / -1; padding-bottom: 0; white-space: normal; color: var(--text-main); }
+}
