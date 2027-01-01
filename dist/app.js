@@ -25,6 +25,9 @@ let USD_TO_UZS = 11808.76;
 document.addEventListener('DOMContentLoaded', () => {
   initConsentAndAnalytics();
   initLeadTracking();
+  // The booking form and TIFC buttons also live on the TIFC page.
+  initConsultationModal();
+  initTifcSection();
   // Everything below exists only on the home page (guide and legal pages stop here).
   if (!document.getElementById('hero')) return;
   initTaxCalculator();
@@ -33,8 +36,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initNewsFeed();
   initCbuRates();
   initLiveChat();
-  initConsultationModal();
-  initTifcSection();
   initFaqAccordion();
   initMobileNavigation();
 });
@@ -1092,10 +1093,32 @@ function initConsultationModal() {
 
     if (waBtn && CONTACT.whatsapp) waBtn.href = `https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(lastMessage)}`;
 
-    consultForm.hidden = true;
-    if (success) success.hidden = false;
-    trackEvent('consultation_form_completed', { service: val('serviceInterest') });
-    showToast(t('Thank you, {name}! Choose WhatsApp or Telegram to send your request.', { name }));
+    const langField = document.getElementById('clientLanguage');
+    if (langField) langField.value = document.documentElement.lang;
+    const submitBtn = document.getElementById('submitConsultBtn');
+    const submitHtml = submitBtn ? submitBtn.innerHTML : '';
+    if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = t('Sending...'); }
+
+    const showResult = sent => {
+      const title = document.getElementById('consultSuccessTitle');
+      const text = document.getElementById('consultSuccessText');
+      if (!sent && title) title.textContent = t('We could not send your request online');
+      if (!sent && text) text.textContent = t('Please send it through WhatsApp or Telegram instead. Your details are ready in the message.');
+      consultForm.hidden = true;
+      if (success) success.hidden = false;
+      if (submitBtn) { submitBtn.disabled = false; submitBtn.innerHTML = submitHtml; }
+    };
+
+    fetch('/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams(new FormData(consultForm)).toString()
+    }).then(r => {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      trackEvent('generate_lead', { method: 'website_form', service: val('serviceInterest') });
+      showResult(true);
+      showToast(t('Thank you, {name}! Your request has been sent.', { name }));
+    }).catch(() => showResult(false));
   });
 
   if (tgBtn) {

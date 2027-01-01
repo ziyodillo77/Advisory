@@ -56,7 +56,7 @@
     <div class="container top-bar-content">
       <div class="top-badge">
         <span class="live-pulse"></span>
-        <a href="#tifc">NEW: Tashkent International Financial Centre — English common law &amp; tax holidays until 2076. See the incentives</a>
+        <a href="/tifc.html">NEW: Tashkent International Financial Centre — English common law &amp; tax holidays until 2076. See the incentives</a>
       </div>
       <div class="top-contacts">
         <a href="{{TELEGRAM_URL}}" target="_blank" rel="noopener" class="top-link">
@@ -92,10 +92,10 @@
       <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
         <ul class="nav-links">
           <li><a href="#services" class="nav-item">Services</a></li>
-          <li><a href="#tifc" class="nav-item nav-new">TIFC</a></li>
+          <li><a href="/tifc.html" class="nav-item nav-new">TIFC</a></li>
+          <li><a href="#about" class="nav-item">About Us</a></li>
           <li><a href="#tools" class="nav-item highlight-link"><i class="fa-solid fa-calculator"></i> Useful Tools</a></li>
           <li><a href="#formation" class="nav-item">Company Formation</a></li>
-          <li><a href="#about" class="nav-item">About Us</a></li>
           <li><a href="#news" class="nav-item">Regulatory Insights</a></li>
           <li><a href="/guides/" class="nav-item">Guides</a></li>
           <li><a href="#faq" class="nav-item">FAQ</a></li>
@@ -394,139 +394,161 @@
         </div>
 
         <!-- Incentive cards -->
-        <div class="tifc-grid">
-          <div class="tifc-card">
-            <div class="service-icon"><i class="fa-solid fa-umbrella-beach"></i></div>
-            <h3>Corporate Tax Holiday</h3>
-            <ul class="service-checklist">
-              <li><i class="fa-solid fa-check"></i> 0% corporate income tax on income from Islamic banking, investment &amp; fund management, reinsurance &amp; insurance brokerage, and brokerage / dealer / underwriting services</li>
-              <li><i class="fa-solid fa-check"></i> Exemption extends to related ancillary services</li>
-              <li><i class="fa-solid fa-check"></i> Exempt income must be accounted for separately</li>
-            </ul>
-          </div>
-
-          <div class="tifc-card">
-            <div class="service-icon"><i class="fa-solid fa-chart-line"></i></div>
-            <h3>Capital Gains &amp; Investment Income</h3>
-            <ul class="service-checklist">
-              <li><i class="fa-solid fa-check"></i> No tax on gains from selling securities or shares in TIFC participants</li>
-              <li><i class="fa-solid fa-check"></i> Dividends &amp; interest on exchange-listed securities exempt</li>
-              <li><i class="fa-solid fa-check"></i> Investment tax residency: foreign-source income exempt (annual residency fee applies)</li>
-            </ul>
-          </div>
-
-          <div class="tifc-card">
-            <div class="service-icon"><i class="fa-solid fa-users"></i></div>
-            <h3>Payroll &amp; Talent</h3>
-            <ul class="service-checklist">
-              <li><i class="fa-solid fa-check"></i> 0% personal income tax for foreign employees</li>
-              <li><i class="fa-solid fa-check"></i> Reduced 7% personal income tax for resident employees</li>
-              <li><i class="fa-solid fa-check"></i> Social tax exemption for qualifying financial-services participants</li>
-            </ul>
-          </div>
-
-          <div class="tifc-card">
-            <div class="service-icon"><i class="fa-solid fa-receipt"></i></div>
-            <h3>VAT, Property, Land &amp; Customs</h3>
-            <ul class="service-checklist">
-              <li><i class="fa-solid fa-check"></i> VAT exemption on qualifying financial services</li>
-              <li><i class="fa-solid fa-check"></i> Property and land tax exemption on TIFC facilities</li>
-              <li><i class="fa-solid fa-check"></i> No customs duties on imports by participants, staff and investment residents</li>
-            </ul>
-          </div>
-
-          <div class="tifc-card featured">
-            <div class="featured-ribbon">ENGLISH LAW</div>
-            <div class="service-icon"><i class="fa-solid fa-gavel"></i></div>
-            <h3>English Law &amp; Independent Court</h3>
-            <ul class="service-checklist">
-              <li><i class="fa-solid fa-check"></i> English &amp; Welsh common law, statutes and precedent apply directly</li>
-              <li><i class="fa-solid fa-check"></i> Tashkent International Commercial Court: first instance &amp; appeal, foreign judges, English-language proceedings</li>
-              <li><i class="fa-solid fa-check"></i> Judgments enforceable across Uzbekistan</li>
-            </ul>
-          </div>
-
-          <div class="tifc-card">
-            <div class="service-icon"><i class="fa-solid fa-money-bill-transfer"></i></div>
-            <h3>Currency &amp; Capital Freedom</h3>
-            <ul class="service-checklist">
-              <li><i class="fa-solid fa-check"></i> Contracts and settlements in any agreed foreign currency</li>
-              <li><i class="fa-solid fa-check"></i> Unrestricted repatriation of capital and income</li>
-              <li><i class="fa-solid fa-check"></i> Protection against confiscation, nationalisation and expropriation</li>
-            </ul>
-          </div>
+        <div class="tifc-teaser-actions">
+          <a href="/tifc.html" class="btn btn-gold btn-lg"><span>See TIFC Incentives &amp; Licensing</span> <i class="fa-solid fa-arrow-right"></i></a>
+          <button class="btn btn-outline btn-lg" id="tifcEligibilityBtn"><i class="fa-solid fa-landmark"></i> <span>Check My TIFC Eligibility</span></button>
         </div>
+      </div>
+    </section>
 
-        <!-- Regime comparison -->
-        <div class="tifc-compare-wrap">
-          <h3 class="tifc-compare-title"><i class="fa-solid fa-table-columns"></i> <span>Regime Comparison at a Glance</span></h3>
-          <div class="table-scroll">
-            <table class="tifc-compare">
-              <thead>
-                <tr>
-                  <th scope="col"></th>
-                  <th scope="col">Standard Regime</th>
-                  <th scope="col">IT Park Resident</th>
-                  <th scope="col" class="col-tifc">TIFC Participant</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr><th scope="row">Governing law</th><td>Uzbek civil law</td><td>Uzbek civil law</td><td class="col-tifc">English common law &amp; equity</td></tr>
-                <tr><th scope="row">Corporate income tax</th><td>15%</td><td>0%</td><td class="col-tifc">0% on qualifying financial services</td></tr>
-                <tr><th scope="row">VAT</th><td>12%</td><td>0% on export services</td><td class="col-tifc">Exempt on qualifying financial services</td></tr>
-                <tr><th scope="row">Employee income tax</th><td>12%</td><td>7.5%</td><td class="col-tifc">0% foreign / 7% resident</td></tr>
-                <tr><th scope="row">Capital gains on securities</th><td>Taxable</td><td>Taxable</td><td class="col-tifc">Exempt</td></tr>
-                <tr><th scope="row">Other charges</th><td>—</td><td>1% of revenue to IT Park</td><td class="col-tifc">Licence fees per FSA rules</td></tr>
-                <tr><th scope="row">Incentives guaranteed until</th><td>—</td><td>2040</td><td class="col-tifc">1 January 2076</td></tr>
-                <tr><th scope="row">Disputes</th><td>State economic courts</td><td>State economic courts</td><td class="col-tifc">Tashkent International Commercial Court</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <!-- Who & how -->
-        <div class="tifc-bottom-grid">
-          <div class="tifc-who">
-            <h3>Who TIFC Is Built For</h3>
-            <div class="tifc-chips">
-              <span class="pill"><i class="fa-solid fa-moon"></i> GCC &amp; Islamic banks</span>
-              <span class="pill"><i class="fa-solid fa-sack-dollar"></i> Asset managers &amp; family offices</span>
-              <span class="pill"><i class="fa-solid fa-shield-halved"></i> Insurers &amp; reinsurance brokers</span>
-              <span class="pill"><i class="fa-solid fa-chart-column"></i> Brokers, dealers &amp; underwriters</span>
-              <span class="pill"><i class="fa-solid fa-coins"></i> Licensed digital-asset businesses*</span>
-              <span class="pill"><i class="fa-solid fa-user-tie"></i> High-net-worth investment residents</span>
+    <!-- ABOUT THE FIRM -->
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-photo-wrapper">
+          <div class="photo-frame">
+            <div class="photo-placeholder">
+              <img src="/assets/mark-white.svg" alt="" class="about-mark" width="150" height="150">
+              <div class="experience-tag">
+                <strong>12+</strong>
+                <span>Years of Leadership in Uzbekistan Finance & Audit</span>
+              </div>
             </div>
-            <p class="tifc-footnote">* Digital-asset exchanges are licensed by the Financial Services Authority but are excluded from the corporate income tax exemption.</p>
           </div>
-
-          <div class="tifc-steps">
-            <h3>How Mezon Advisory Gets You In</h3>
-            <ol>
-              <li><strong>Eligibility &amp; structure review</strong> — map your activities to the qualifying service lists and model your tax position.</li>
-              <li><strong>Licensing</strong> — prepare and file your application with the TIFC Financial Services Authority.</li>
-              <li><strong>Set-up &amp; substance</strong> — entity, office, bank accounts, visas for staff and families.</li>
-              <li><strong>Ongoing compliance</strong> — separate accounting for exempt income, IFRS reporting and audit.</li>
-            </ol>
+          <div class="credentials-card">
+            <h4>Professional Accreditations</h4>
+            <div class="cred-item">
+              <i class="fa-solid fa-certificate"></i>
+              <span>Member of Chamber of Auditors of Uzbekistan</span>
+            </div>
+            <div class="cred-item">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <span>IFRS & International Accounting Specialist</span>
+            </div>
+            <div class="cred-item">
+              <i class="fa-solid fa-scale-balanced"></i>
+              <span>Specialist in Islamic Finance & Shariah Governance</span>
+            </div>
+            <div class="cred-item">
+              <i class="fa-solid fa-briefcase"></i>
+              <span>Former Big 4 & Top Advisory Firm Leadership Experience</span>
+            </div>
           </div>
         </div>
 
-        <div class="tifc-status-note">
-          <i class="fa-solid fa-circle-info"></i>
-          <p><strong>Launch status:</strong> TIFC bodies are adopting implementing regulations within 12 months of the July 2026 Constitutional Law. The Centre's boundaries, final service lists, licence fees and tax-administration rules are being published in stages, and we track each one. This summary is general information, not legal or tax advice.</p>
+        <div class="about-details">
+          <span class="section-badge">ABOUT US</span>
+          <h2 class="about-name">Mezon Advisory</h2>
+          <p class="about-title-role">Independent Tax, Audit &amp; Investment Advisory Firm in Tashkent</p>
+          
+          <div class="about-bio">
+            <p>
+              With over a decade of hands-on leadership in Uzbekistan's capital markets and fiscal landscape, our senior advisors provide premier financial guidance to foreign investors, multinational enterprises, and GCC investment houses.
+            </p>
+            <p>
+              Our team has structured high-value cross-border transactions, safeguarded businesses against tax exposure, steered complex IFRS transitions, and successfully established dozens of international operations in Tashkent.
+            </p>
+            <p>
+              Our philosophy combines the analytic rigor of global consulting giants with an unmatched, ground-level understanding of Uzbekistan’s regulatory, banking, and tax authorities.
+            </p>
+          </div>
+
+          <div class="about-highlights">
+            <div class="highlight-box">
+              <i class="fa-solid fa-comments-dollar"></i>
+              <div>
+                <h5>Multilingual Boardroom Delivery</h5>
+                <span>Fluent advisory in English, Arabic, Russian, and Uzbek for seamless international alignment.</span>
+              </div>
+            </div>
+            <div class="highlight-box">
+              <i class="fa-solid fa-lock"></i>
+              <div>
+                <h5>Strict Fiduciary Confidentiality</h5>
+                <span>Full NDA protection and institutional security protocols for all financial disclosures.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-social-links">
+            <a href="{{TELEGRAM_URL}}" target="_blank" rel="noopener" class="btn btn-outline tg-hover">
+              <i class="fa-brands fa-telegram"></i> Telegram
+            </a>
+            <a href="{{WHATSAPP_URL}}" data-contact="whatsapp" target="_blank" rel="noopener" class="btn btn-outline wa-hover">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp
+            </a>
+            <a href="{{INSTAGRAM_URL}}" target="_blank" rel="noopener" class="btn btn-outline ig-hover">
+              <i class="fa-brands fa-instagram"></i> Instagram
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE STUDIES & CLIENT IMPACT -->
+    <section class="cases-section" id="cases">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-badge">PROVEN IMPACT</span>
+          <h2 class="section-title">Case Studies: Delivering Measurable Results</h2>
+          <p class="section-desc">Real challenges transformed into sustainable financial growth in Uzbekistan.</p>
         </div>
 
-        <div class="formation-cta-banner tifc-cta">
-          <div class="banner-text">
-            <h3>Is your business eligible for TIFC incentives?</h3>
-            <p>Get a confidential eligibility assessment and a tax comparison against IT Park and the standard regime.</p>
+        <div class="cases-grid">
+          <div class="case-card">
+            <div class="case-sector">GCC / UAE Investment Fund</div>
+            <h3>Gulf Sovereign-Backed Energy & Agri Venture</h3>
+            <p class="case-problem">A prominent Abu Dhabi investment fund required tax structuring, Shariah-compliant joint venture governance, and regulatory licensing for a $45M Uzbekistan agribusiness expansion.</p>
+            <div class="case-results">
+              <div class="res-stat">
+                <strong>0% WHT</strong>
+                <span>Tax Treaty Relief Applied</span>
+              </div>
+              <div class="res-stat">
+                <strong>21 Days</strong>
+                <span>Turnkey Incorporation & Banking</span>
+              </div>
+            </div>
+            <div class="case-footer">
+              <i class="fa-solid fa-check-circle"></i> UAE-Uzbekistan Double Tax Treaty relief fully secured.
+            </div>
           </div>
-          <div class="banner-actions">
-            <button class="btn btn-gold btn-lg" id="tifcEligibilityBtn">
-              <i class="fa-solid fa-landmark"></i> <span>Check My TIFC Eligibility</span>
-            </button>
-            <button class="btn btn-outline btn-lg" id="tifcCalcBtn">
-              <i class="fa-solid fa-calculator"></i> <span>Compare in Calculator</span>
-            </button>
+
+          <div class="case-card">
+            <div class="case-sector">Global SaaS / Tech Scale-up</div>
+            <h3>US Tech Firm Entry via IT Park Residency</h3>
+            <p class="case-problem">A California-based software scale-up required a high-capacity engineering hub in Tashkent without incurring US double taxation or complex local VAT burdens.</p>
+            <div class="case-results">
+              <div class="res-stat">
+                <strong>$420k+</strong>
+                <span>Tax Saved in Year 1</span>
+              </div>
+              <div class="res-stat">
+                <strong>14 Days</strong>
+                <span>Full Incorporation to Bank Access</span>
+              </div>
+            </div>
+            <div class="case-footer">
+              <i class="fa-solid fa-check-circle"></i> 0% Corporate Tax, 0% VAT, 7.5% PIT structured.
+            </div>
+          </div>
+
+          <div class="case-card">
+            <div class="case-sector">European Joint Venture</div>
+            <h3>Industrial Audit & IFRS Parallel Restatement</h3>
+            <p class="case-problem">A German industrial components manufacturer acquired an equity stake in an Uzbek plant, requiring urgent restatement of 3 years of local NAS accounts into audited IFRS.</p>
+            <div class="case-results">
+              <div class="res-stat">
+                <strong>Clean</strong>
+                <span>Independent Audit Opinion</span>
+              </div>
+              <div class="res-stat">
+                <strong>$12M</strong>
+                <span>International Credit Line Unlocked</span>
+              </div>
+            </div>
+            <div class="case-footer">
+              <i class="fa-solid fa-check-circle"></i> Complete IFRS balance sheet conversion & ERP alignment.
+            </div>
           </div>
         </div>
       </div>
@@ -895,88 +917,6 @@
       </div>
     </section>
 
-    <!-- ABOUT THE FIRM -->
-    <section class="about-section" id="about">
-      <div class="container about-grid">
-        <div class="about-photo-wrapper">
-          <div class="photo-frame">
-            <div class="photo-placeholder">
-              <img src="/assets/mark-white.svg" alt="" class="about-mark" width="150" height="150">
-              <div class="experience-tag">
-                <strong>12+</strong>
-                <span>Years of Leadership in Uzbekistan Finance & Audit</span>
-              </div>
-            </div>
-          </div>
-          <div class="credentials-card">
-            <h4>Professional Accreditations</h4>
-            <div class="cred-item">
-              <i class="fa-solid fa-certificate"></i>
-              <span>Member of Chamber of Auditors of Uzbekistan</span>
-            </div>
-            <div class="cred-item">
-              <i class="fa-solid fa-graduation-cap"></i>
-              <span>IFRS & International Accounting Specialist</span>
-            </div>
-            <div class="cred-item">
-              <i class="fa-solid fa-scale-balanced"></i>
-              <span>Specialist in Islamic Finance & Shariah Governance</span>
-            </div>
-            <div class="cred-item">
-              <i class="fa-solid fa-briefcase"></i>
-              <span>Former Big 4 & Top Advisory Firm Leadership Experience</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="about-details">
-          <span class="section-badge">ABOUT US</span>
-          <h2 class="about-name">Mezon Advisory</h2>
-          <p class="about-title-role">Independent Tax, Audit &amp; Investment Advisory Firm in Tashkent</p>
-          
-          <div class="about-bio">
-            <p>
-              With over a decade of hands-on leadership in Uzbekistan's capital markets and fiscal landscape, our senior advisors provide premier financial guidance to foreign investors, multinational enterprises, and GCC investment houses.
-            </p>
-            <p>
-              Our team has structured high-value cross-border transactions, safeguarded businesses against tax exposure, steered complex IFRS transitions, and successfully established dozens of international operations in Tashkent.
-            </p>
-            <p>
-              Our philosophy combines the analytic rigor of global consulting giants with an unmatched, ground-level understanding of Uzbekistan’s regulatory, banking, and tax authorities.
-            </p>
-          </div>
-
-          <div class="about-highlights">
-            <div class="highlight-box">
-              <i class="fa-solid fa-comments-dollar"></i>
-              <div>
-                <h5>Multilingual Boardroom Delivery</h5>
-                <span>Fluent advisory in English, Arabic, Russian, and Uzbek for seamless international alignment.</span>
-              </div>
-            </div>
-            <div class="highlight-box">
-              <i class="fa-solid fa-lock"></i>
-              <div>
-                <h5>Strict Fiduciary Confidentiality</h5>
-                <span>Full NDA protection and institutional security protocols for all financial disclosures.</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="about-social-links">
-            <a href="{{TELEGRAM_URL}}" target="_blank" rel="noopener" class="btn btn-outline tg-hover">
-              <i class="fa-brands fa-telegram"></i> Telegram
-            </a>
-            <a href="{{WHATSAPP_URL}}" data-contact="whatsapp" target="_blank" rel="noopener" class="btn btn-outline wa-hover">
-              <i class="fa-brands fa-whatsapp"></i> WhatsApp
-            </a>
-            <a href="{{INSTAGRAM_URL}}" target="_blank" rel="noopener" class="btn btn-outline ig-hover">
-              <i class="fa-brands fa-instagram"></i> Instagram
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- LIVE REGULATORY NEWS & CENTRAL ASIA FINANCIAL INSIGHTS -->
     <section class="news-section" id="news">
@@ -1052,75 +992,6 @@
       </div>
     </section>
 
-    <!-- CASE STUDIES & CLIENT IMPACT -->
-    <section class="cases-section" id="cases">
-      <div class="container">
-        <div class="section-header text-center">
-          <span class="section-badge">PROVEN IMPACT</span>
-          <h2 class="section-title">Case Studies: Delivering Measurable Results</h2>
-          <p class="section-desc">Real challenges transformed into sustainable financial growth in Uzbekistan.</p>
-        </div>
-
-        <div class="cases-grid">
-          <div class="case-card">
-            <div class="case-sector">GCC / UAE Investment Fund</div>
-            <h3>Gulf Sovereign-Backed Energy & Agri Venture</h3>
-            <p class="case-problem">A prominent Abu Dhabi investment fund required tax structuring, Shariah-compliant joint venture governance, and regulatory licensing for a $45M Uzbekistan agribusiness expansion.</p>
-            <div class="case-results">
-              <div class="res-stat">
-                <strong>0% WHT</strong>
-                <span>Tax Treaty Relief Applied</span>
-              </div>
-              <div class="res-stat">
-                <strong>21 Days</strong>
-                <span>Turnkey Incorporation & Banking</span>
-              </div>
-            </div>
-            <div class="case-footer">
-              <i class="fa-solid fa-check-circle"></i> UAE-Uzbekistan Double Tax Treaty relief fully secured.
-            </div>
-          </div>
-
-          <div class="case-card">
-            <div class="case-sector">Global SaaS / Tech Scale-up</div>
-            <h3>US Tech Firm Entry via IT Park Residency</h3>
-            <p class="case-problem">A California-based software scale-up required a high-capacity engineering hub in Tashkent without incurring US double taxation or complex local VAT burdens.</p>
-            <div class="case-results">
-              <div class="res-stat">
-                <strong>$420k+</strong>
-                <span>Tax Saved in Year 1</span>
-              </div>
-              <div class="res-stat">
-                <strong>14 Days</strong>
-                <span>Full Incorporation to Bank Access</span>
-              </div>
-            </div>
-            <div class="case-footer">
-              <i class="fa-solid fa-check-circle"></i> 0% Corporate Tax, 0% VAT, 7.5% PIT structured.
-            </div>
-          </div>
-
-          <div class="case-card">
-            <div class="case-sector">European Joint Venture</div>
-            <h3>Industrial Audit & IFRS Parallel Restatement</h3>
-            <p class="case-problem">A German industrial components manufacturer acquired an equity stake in an Uzbek plant, requiring urgent restatement of 3 years of local NAS accounts into audited IFRS.</p>
-            <div class="case-results">
-              <div class="res-stat">
-                <strong>Clean</strong>
-                <span>Independent Audit Opinion</span>
-              </div>
-              <div class="res-stat">
-                <strong>$12M</strong>
-                <span>International Credit Line Unlocked</span>
-              </div>
-            </div>
-            <div class="case-footer">
-              <i class="fa-solid fa-check-circle"></i> Complete IFRS balance sheet conversion & ERP alignment.
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- FREQUENTLY ASKED QUESTIONS (FAQ) ACCORDION -->
     <section class="faq-section" id="faq">
@@ -1244,7 +1115,7 @@
           <li><a href="#services">Full Accounting Outsourcing</a></li>
           <li><a href="#formation">Company Formation (LLC / FE)</a></li>
           <li><a href="#services">IT Park Residency (0% Tax)</a></li>
-          <li><a href="#tifc">TIFC Licensing &amp; Entry</a></li>
+          <li><a href="/tifc.html">TIFC Licensing &amp; Entry</a></li>
           <li><a href="#services">Islamic & Shariah Finance</a></li>
         </ul>
       </div>
@@ -1361,32 +1232,35 @@
         </button>
       </div>
 
-      <form id="consultForm" class="consult-form">
+      <form id="consultForm" class="consult-form" name="consultation" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="consultation">
+        <input type="hidden" name="language" id="clientLanguage" value="en">
+        <div class="hp-field" aria-hidden="true"><input type="text" name="bot-field" tabindex="-1" autocomplete="off"></div>
         <div class="form-row">
           <div class="form-group half">
             <label for="clientName">Full Name *</label>
-            <input type="text" id="clientName" class="form-control" placeholder="e.g. Sheikh Mohammed Al-Fassi / John Smith" required>
+            <input type="text" id="clientName" name="name" class="form-control" placeholder="e.g. Sheikh Mohammed Al-Fassi / John Smith" required>
           </div>
           <div class="form-group half">
             <label for="clientCompany">Company / Organization *</label>
-            <input type="text" id="clientCompany" class="form-control" placeholder="e.g. Gulf Capital Investment LLC" required>
+            <input type="text" id="clientCompany" name="company" class="form-control" placeholder="e.g. Gulf Capital Investment LLC" required>
           </div>
         </div>
 
         <div class="form-row">
           <div class="form-group half">
             <label for="clientEmail">Email Address *</label>
-            <input type="email" id="clientEmail" class="form-control" placeholder="contact@gulfcapital.ae" required>
+            <input type="email" id="clientEmail" name="email" class="form-control" placeholder="contact@gulfcapital.ae" required>
           </div>
           <div class="form-group half">
             <label for="clientTelegram">Telegram Handle or WhatsApp Number *</label>
-            <input type="text" id="clientTelegram" class="form-control" placeholder="@username or +971..." required>
+            <input type="text" id="clientTelegram" name="contact" class="form-control" placeholder="@username or +971..." required>
           </div>
         </div>
 
         <div class="form-group">
           <label for="serviceInterest">Primary Service Required *</label>
-          <select id="serviceInterest" class="form-control" required>
+          <select id="serviceInterest" name="service" class="form-control" required>
             <option value="Company Formation & Market Entry">Company Formation & Market Entry in Uzbekistan</option>
             <option value="Corporate Tax Planning & Optimization">Corporate Tax Planning & Optimization</option>
             <option value="Statutory & IFRS Financial Audit">Statutory & IFRS Financial Audit</option>
@@ -1400,7 +1274,7 @@
 
         <div class="form-group">
           <label for="clientNotes">Brief Project Description or Questions</label>
-          <textarea id="clientNotes" class="form-control" rows="3" placeholder="Tell us about your timeline, business activities, or specific investment targets..."></textarea>
+          <textarea id="clientNotes" name="notes" class="form-control" rows="3" placeholder="Tell us about your timeline, business activities, or specific investment targets..."></textarea>
         </div>
 
         <div class="instant-connect-pills">
@@ -1416,19 +1290,19 @@
           </a>
         </div>
 
-        <p class="form-privacy-note"><i class="fa-solid fa-lock"></i> Your details are not stored on this website. They go directly into your WhatsApp or Telegram message. See our <a href="/privacy.html">Privacy Policy</a>.</p>
+        <p class="form-privacy-note"><i class="fa-solid fa-lock"></i> Your details are sent securely to Mezon Advisory and used only to reply to your request. See our <a href="/privacy.html">Privacy Policy</a>.</p>
 
         <div class="modal-footer">
           <button type="submit" class="btn btn-primary btn-block btn-lg" id="submitConsultBtn">
-            <i class="fa-solid fa-paper-plane"></i> Prepare My Request
+            <i class="fa-solid fa-paper-plane"></i> Send My Request
           </button>
         </div>
       </form>
 
       <div class="consult-success" id="consultSuccess" hidden>
         <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
-        <h3>Your request is ready to send</h3>
-        <p>Send your request through one of our channels. For Telegram, your details are copied to your clipboard so you can paste them into the chat.</p>
+        <h3 id="consultSuccessTitle">Thank you. Your request has been sent.</h3>
+        <p id="consultSuccessText">We have received your details and will contact you by email or messenger. Want to talk sooner? Message us directly:</p>
         <div class="success-actions">
           <a class="btn btn-lg wa-send-btn" id="sendViaWhatsApp" data-contact="whatsapp" href="#" target="_blank" rel="noopener">
             <i class="fa-brands fa-whatsapp"></i> Send via WhatsApp

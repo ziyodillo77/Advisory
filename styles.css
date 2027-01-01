@@ -4301,3 +4301,12 @@ a.lang-btn[aria-current="page"] {
   .consult-form .form-row { flex-direction: column; gap: 0; }
   .form-control, input, select, textarea { font-size: 16px; }
 }
+
+/* Netlify form honeypot, TIFC teaser/page, swipe hint */
+.hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.tifc-teaser-actions { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-top: 2rem; }
+.tifc-page { padding-top: 3rem; }
+.simple-header .container { display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap; }
+.simple-header .brand-logo { margin-inline-end: auto; }
+.table-swipe-hint { display: none; font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem; text-align: center; }
+@media (max-width: 768px) { .table-swipe-hint { display: block; } }

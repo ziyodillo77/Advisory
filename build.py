@@ -51,7 +51,7 @@ LANGS = {
     "uz": {"dir": "ltr", "prefix": "uz/", "og": "uz_UZ"},
 }
 
-PAGES = ["index.html", "privacy.html"]
+PAGES = ["index.html", "privacy.html", "tifc.html"]
 
 # Investor guides: every folder guides/<slug>/ with en/ru/ar/uz .html files, each starting with a
 # metadata comment (title, description, tag, minutes, published, updated). New guides are picked up
@@ -182,7 +182,7 @@ def seo_block(lang, page):
 def localize_links(src, lang, page):
     prefix = LANGS[lang]["prefix"]
     # Internal page links (not the language switcher, which carries hreflang)
-    src = re.sub(r'href="/privacy\.html"', f'href="/{prefix}privacy.html"', src)
+    src = re.sub(r'href="/(privacy|tifc)\.html"', lambda m: f'href="/{prefix}{m.group(1)}.html"', src)
     src = re.sub(r'href="/"(?!\s+hreflang)', f'href="/{prefix}"', src)
     src = re.sub(r'href="/(guides/|#)', lambda m: f'href="/{prefix}{m.group(1)}', src)
 
@@ -419,7 +419,7 @@ def all_pages():
     return PAGES + ["guides/"] + [guide_page(slug) for slug in all_guides()]
 
 
-SITEMAP_PRIORITY = {"index.html": "1.0", "privacy.html": "0.3", "guides/": "0.7"}
+SITEMAP_PRIORITY = {"index.html": "1.0", "privacy.html": "0.3", "tifc.html": "0.8", "guides/": "0.7"}
 
 
 def write_sitemap():
