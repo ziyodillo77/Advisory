@@ -361,6 +361,10 @@ def build(check=False):
             out = out.replace('"@type": "ProfessionalService",',
                               f'"@type": "ProfessionalService",\n    "url": "{SITE_URL}/",')
             out = localize_links(out, lang, page)
+            if lang != "en":
+                # Netlify reads the form definition (and email labels) from the English page only;
+                # translated pages still submit to it through their form-name field.
+                out = out.replace(' data-netlify="true" netlify-honeypot="bot-field"', "")
             out = apply_contacts(out)
             if lang != "en" and d["js"]:
                 payload = json.dumps(d["js"], ensure_ascii=False).replace("</", "<\\/")
